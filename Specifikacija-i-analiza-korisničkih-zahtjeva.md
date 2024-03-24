@@ -126,38 +126,38 @@ Prioritet   [1-5] | 1
 Izvor/Porijeklo | Dokument opisa problemske domene 
 
 
-Identifikator |
+Identifikator |FZ-3
 -- | --
-Zahtjev | 
-Obrazloženje | 
-Način   provjere | 
-Prioritet   [1-5] | 
-Izvor/Porijeklo | 
+Zahtjev | Sustav će omogućiti definiranje autobusnih stanica uz mogućnost unosa, izmjene i brisanja stanica.
+Obrazloženje | Ova funkcionalnost omogućuje precizno definiranje lokacija autobusnih stajališta kako bi putnici mogli jasno vidjeti raspored dolazaka autobusa na određenu stanicu.
+Način   provjere | Provjera se može izvršiti provjerom mogućnosti unosa, izmjene i brisanja stanica putem korisničkog sučelja sustava.
+Prioritet   [1-5] | 1
+Izvor/Porijeklo | Dokument opisa problemske domene 
 
 
-Identifikator |
+Identifikator |FZ-4
 -- | --
-Zahtjev | 
-Obrazloženje | 
-Način   provjere | 
-Prioritet   [1-5] | 
-Izvor/Porijeklo | 
+Zahtjev | Sustav će omogućiti praćenje lokacije autobusa u stvarnom vremenu
+Obrazloženje | Ova funkcionalnost omogućuje putnicima da putem aplikacije ili internetskog preglednika prate položaj autobusa te planiraju svoje putovanje.
+Način   provjere | Provjera se može izvršiti praćenjem stvarnog položaja autobusa na karti putem korisničkog sučelja ili mobilne aplikacije.
+Prioritet   [1-5] | 2
+Izvor/Porijeklo | Dokument opisa problemske domene 
 
-Identifikator |
+Identifikator |FZ-5
 -- | --
-Zahtjev | 
-Obrazloženje | 
-Način   provjere | 
-Prioritet   [1-5] | 
-Izvor/Porijeklo | 
+Zahtjev | Sustav će omogućiti ispis informacija o voznom parku, stanicama, linijama i voznim redovima
+Obrazloženje | Ova funkcionalnost omogućuje pregled informacija o voznom parku, stanicama, linijama i voznim redovima kako bi se olakšala komunikacija unutar tvrtke i s putnicima. Također pruža korisnicima jasne smjernice za planiranje putovanja.
+Način   provjere | Provjera se može izvršiti kroz generiranje i ispis informacija putem korisničkog sučelja ili izvoza podataka u odgovarajući format.
+Prioritet   [1-5] | 1
+Izvor/Porijeklo | Dokument opisa problemske domene 
 
-Identifikator |
+Identifikator |FZ-6
 -- | --
-Zahtjev | 
-Obrazloženje | 
-Način   provjere | 
-Prioritet   [1-5] | 
-Izvor/Porijeklo | 
+Zahtjev | Sustav će omogućiti prikaz autobusnih linija i voznih redova na autobusnim stanicama za putnike.
+Obrazloženje | Prikaz informacija na stanicama olakšava putnicima planiranje putovanja.
+Način   provjere | Informacije o autobusnim linijama i voznim redovima na stanicama vidljive svim korisnicima
+Prioritet   [1-5] | 1
+Izvor/Porijeklo | Dokument opisa problemske domene 
 
 Identifikator |
 -- | --
