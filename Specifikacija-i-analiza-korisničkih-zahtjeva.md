@@ -21,10 +21,15 @@ Očekuje se da će "Gradski prijevoz Varaždin" donijeti niz dobrobiti i unaprje
 ### 1.3. Definicije, akronimi i skraćenice
 
 Gradski prijevoz Varaždin – Naziv softverskog rješenja za upravljanja gradskim prijevozom putnika, uz kojeg dolaze i nastavci poput 1.0 ili 2.0 koji ukazuju na verziju rješenja.
+
 Bus – Skraćenica za autobus, koristi se na mjestima u tekstu gdje je prikladno 
+
 VR – vozni red
+
 Gradski autobusi Varaždin – Naziv tvrtke koja se baci gradskim prijevozom u gradu Varaždinu nad kojom se provodi digitalizacija.
+
 DBMS - Sustavi za upravljanje bazama podataka su softverski sustavi koji se koriste za pohranjivanje, dohvaćanje i pokretanje upita za podatke
+
 API - Sučelje za programiranje aplikacija je način na koji dva ili više računalnih programa ili komponenti međusobno komuniciraj
 
 HTTPS - Zaštićeni protokol prijenosa hiperteksta (HTTPS) je sigurna verzija HTTP-a , koji je primarni protokol koji se koristi za slanje podataka između web-preglednika i web-mjesta.
