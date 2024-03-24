@@ -128,9 +128,9 @@ Izvor/Porijeklo | Dokument opisa problemske domene
 
 Identifikator |FZ-3
 -- | --
-Zahtjev | Sustav će omogućiti definiranje autobusnih stanica uz mogućnost unosa, izmjene i brisanja stanica.
-Obrazloženje | Ova funkcionalnost omogućuje precizno definiranje lokacija autobusnih stajališta kako bi putnici mogli jasno vidjeti raspored dolazaka autobusa na određenu stanicu.
-Način   provjere | Provjera se može izvršiti provjerom mogućnosti unosa, izmjene i brisanja stanica putem korisničkog sučelja sustava.
+Zahtjev | Sustav će omogućiti definiranje voznih linija i voznog reda
+Obrazloženje | Ova funkcionalnost omogućuje precizno planiranje ruta i voznih redova kako bi se osigurala točnost i učinkovitost gradskog prijevoza.
+Način   provjere | Provjera se može izvršiti kroz simulaciju unosa, izmjene i brisanja linija te definiranja voznog reda za svaku liniju, uz provjeru ispravnosti prikaza voznih redova putem korisničkog sučelja.
 Prioritet   [1-5] | 1
 Izvor/Porijeklo | Dokument opisa problemske domene 
 
