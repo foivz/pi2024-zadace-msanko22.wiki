@@ -117,6 +117,65 @@ Način   provjere | Provjera se može izvršiti kroz sustavski test koji simulir
 Prioritet   [1-5] | 1
 Izvor/Porijeklo | Dokument opisa problemske domene 
 
+Identifikator |FZ-2
+-- | --
+Zahtjev | Sustav će omogućiti definiranje autobusnih stanica uz mogućnost unosa, izmjene i brisanja stanica.
+Obrazloženje | Ova funkcionalnost omogućuje precizno definiranje lokacija autobusnih stajališta kako bi putnici mogli jasno vidjeti raspored dolazaka autobusa na određenu stanicu.
+Način   provjere | Provjera se može izvršiti provjerom mogućnosti unosa, izmjene i brisanja stanica putem korisničkog sučelja sustava.
+Prioritet   [1-5] | 1
+Izvor/Porijeklo | Dokument opisa problemske domene 
+
+
+Identifikator |
+-- | --
+Zahtjev | 
+Obrazloženje | 
+Način   provjere | 
+Prioritet   [1-5] | 
+Izvor/Porijeklo | 
+
+
+Identifikator |
+-- | --
+Zahtjev | 
+Obrazloženje | 
+Način   provjere | 
+Prioritet   [1-5] | 
+Izvor/Porijeklo | 
+
+Identifikator |
+-- | --
+Zahtjev | 
+Obrazloženje | 
+Način   provjere | 
+Prioritet   [1-5] | 
+Izvor/Porijeklo | 
+
+Identifikator |
+-- | --
+Zahtjev | 
+Obrazloženje | 
+Način   provjere | 
+Prioritet   [1-5] | 
+Izvor/Porijeklo | 
+
+Identifikator |
+-- | --
+Zahtjev | 
+Obrazloženje | 
+Način   provjere | 
+Prioritet   [1-5] | 
+Izvor/Porijeklo | 
+
+
+Identifikator |
+-- | --
+Zahtjev | 
+Obrazloženje | 
+Način   provjere | 
+Prioritet   [1-5] | 
+Izvor/Porijeklo | 
+
 Identifikator | Jedinstveni identifikator zahtjeva.
 -- | --
 Zahtjev | Opis zahtjeva u obliku „Sustav će   omogućiti <funkcionalnost> <objekt> uz <ograničenja>“.   Stil pisanja treba biti ujednačen. Prilikom formulacije vodite se prihvaćenim   smjernicama za definiranje zahtjeva, kao npr. onima navedenim u INCOSE   Smjernicama za pisanje zahtjeva.
