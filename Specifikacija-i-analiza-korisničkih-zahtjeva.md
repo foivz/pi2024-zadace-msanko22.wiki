@@ -117,6 +117,9 @@ Način   provjere | Provjera se može izvršiti kroz sustavski test koji simulir
 Prioritet   [1-5] | 1
 Izvor/Porijeklo | Dokument opisa problemske domene 
 
+![Skica definiranja vozila u voznom parku](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/96433ecf-b40b-43d5-aa45-9bce8bbd2bc9)
+
+
 Identifikator |FZ-2
 -- | --
 Zahtjev | Sustav će omogućiti definiranje autobusnih stanica uz mogućnost unosa, izmjene i brisanja stanica.
@@ -124,6 +127,8 @@ Obrazloženje | Ova funkcionalnost omogućuje precizno definiranje lokacija auto
 Način   provjere | Provjera se može izvršiti provjerom mogućnosti unosa, izmjene i brisanja stanica putem korisničkog sučelja sustava.
 Prioritet   [1-5] | 1
 Izvor/Porijeklo | Dokument opisa problemske domene 
+
+![Skica definiranja autobusnih stanica](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/4e0cb000-3ac0-4c3f-b46d-647210f44657)
 
 
 Identifikator |FZ-3
@@ -134,6 +139,8 @@ Način   provjere | Provjera se može izvršiti kroz simulaciju unosa, izmjene i
 Prioritet   [1-5] | 1
 Izvor/Porijeklo | Dokument opisa problemske domene 
 
+![Skica defiranja voznih linija i voznog reda](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/dff719cd-305f-4994-9006-dca872698f48)
+
 
 Identifikator |FZ-4
 -- | --
@@ -143,6 +150,9 @@ Način   provjere | Provjera se može izvršiti praćenjem stvarnog položaja au
 Prioritet   [1-5] | 2
 Izvor/Porijeklo | Dokument opisa problemske domene 
 
+![Skica praćenja lokacije autobusa](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/36d418f9-da20-4c74-9593-67330267aa1a)
+
+
 Identifikator |FZ-5
 -- | --
 Zahtjev | Sustav će omogućiti ispis informacija o voznom parku, stanicama, linijama i voznim redovima
@@ -150,6 +160,9 @@ Obrazloženje | Ova funkcionalnost omogućuje pregled informacija o voznom parku
 Način   provjere | Provjera se može izvršiti kroz generiranje i ispis informacija putem korisničkog sučelja ili izvoza podataka u odgovarajući format.
 Prioritet   [1-5] | 1
 Izvor/Porijeklo | Dokument opisa problemske domene 
+
+![Skica informacija o voznom parku, stanicama, linijama i voznim redovima](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/5f8a631c-3dbf-46d9-a1ca-34cefe9e873d)
+
 
 Identifikator |FZ-6
 -- | --
@@ -159,6 +172,9 @@ Način   provjere | Informacije o autobusnim linijama i voznim redovima na stani
 Prioritet   [1-5] | 1
 Izvor/Porijeklo | Dokument opisa problemske domene 
 
+![Skica prikaza autobusnih linija i voznih redova na autobusnim stanicama](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/4217168d-d755-47d9-a273-bb8abaa313b2)
+
+
 Identifikator |FZ-7
 -- | --
 Zahtjev | Sustav će omogućiti kupovinu karata putem kioska na autobusnim stanicama.
@@ -166,6 +182,8 @@ Obrazloženje | Ova funkcionalnost omogućuje putnicima brzu i jednostavnu kupov
 Način   provjere | Provjera se može izvršiti kroz simulaciju kupovine karata putem kioska te provjerom ispravnosti izdavanja karata i plaćanja.
 Prioritet   [1-5] | 2
 Izvor/Porijeklo | Dokument opisa problemske domene 
+
+![Skica kupnje karata preko kioska](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/84c3f381-16ec-47ac-a8bc-aaba978649b3)
 
 
 Identifikator |FZ-8
@@ -176,22 +194,56 @@ Način   provjere | Provjera se može izvršiti kroz simulaciju očitavanja kara
 Prioritet   [1-5] | 2
 Izvor/Porijeklo | Dokument opisa problemske domene 
 
+![Skica očitavanja karata u autobusu](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/b0ad1bd7-7be3-4ef5-86e1-63a3ac7bf73d)
+
 
 ### 3.1. Dinamika realizacije zahtjeva
+U inicijalnoj verziji softvera „Gradski prijevoz Varaždin 1.0“ biti će realizirani samo zahtjevi sa većim prioritetom. To uključuje:
+* **FZ-1 -** Sustav će omogućiti definiranje vozila u voznom parku
+* **FZ-2 -** Sustav će omogućiti definiranje autobusnih stanica uz mogućnost unosa, izmjene i brisanja stanica.
+* **FZ-3 -** Sustav će omogućiti definiranje voznih linija i voznog reda
+* **FZ-4 -** Sustav će omogućiti praćenje lokacije autobusa u stvarnom vremenu
+* **FZ-5 -** Sustav će omogućiti ispis informacija o voznom parku, stanicama, linijama i voznim redovima
+* **FZ-6 -** Sustav će omogućiti prikaz autobusnih linija i voznih redova na autobusnim stanicama za putnike.
+
+U narednim verzijama tj. u verziji 2.0 planirana je realizacija ostalih zahtjeva:
+* **FZ-7 -** Sustav će omogućiti kupovinu karata putem kioska na autobusnim stanicama.
+* **FZ-8 -** Sustav će omogućiti očitavanje karata putnika na ulazu u autobus putem uređaja za skeniranje karata.
 
 
 ## 4. Nefunkcionalni zahtjevi
 
 ### 4.1. Izgled softvera
+* **NFZ - 1**Sustav će interakciju s korisnikom provoditi preko grafičkog sučelja kako bi se osigurala intuitivnost i korisničko iskustvo prilikom praćenja vozila i pregleda voznih redova.
+* **NFZ – 2** Sustav će pratiti formalan/korporativni stil grafičkog sučelja radi održavanja koherentnosti s identitetom i imidžom tvrtke Gradski autobusi Varaždin.
 
-### 4.2. Upotrebljivost softvera
-
-### 4.3. Performanse softvera
-
-### 4.4. Izvođenje softvera i okruženje
-
-### 4.5. Sigurnost i privatnost
-
-### 4.6. Ostalo
+### 4.2. Performanse softvera
+* **NFZ- 3** Sustav će biti dostupan 24 sata na dan 365 dana u godini.
 
 ## 5. Skice zaslona
+
+### 5.1. Skica definiranja vozila u voznom parku
+![Skica definiranja vozila u voznom parku](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/3decd13d-7d27-4d7e-8ed7-b8df27ce8e2b)
+
+### 5.2. Skica definiranja autobusnih stanica
+![Skica definiranja autobusnih stanica](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/ab2c62b4-18dc-4a45-95a4-e694c2ec71bc)
+
+### 5.3. Skica definiranja veznih linija i voznog reda
+![Skica definiranja voznih linija i voznog reda](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/28641f55-a1c4-41f4-bc82-421fda338634)
+
+### 5.4. Skica praćenja lokacije autobusa
+![Skica praćenja lokacije autobusa](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/dc9bcbf0-b816-46af-9569-9f0c9d955df8)
+
+### 5.5. Skica informacija o voznom parku, stanicama, linijama i voznim redovima
+![Skica informacija o voznom parku, stanicama, linijama i voznim redovima](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/afb6d4d8-70f4-4af2-b2c7-4ed3f2de9bf2)
+
+### 5.6. Skica prikaza autbusnih linija i voznih redova na autobusnim stanicama
+![Skica prikaza autobusnih linija i voznih redova na autobusnim stanicama](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/fa93a64e-63b8-4d2e-b538-986571689f1c)
+
+### 5.7. Skica kupnje karata preko kioska
+![Skica kupnje karata preko kioska](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/1eabd56d-df51-482a-9b80-0bbb3edcb843)
+
+### 5.8. Skica očitavanja karata u autobusu
+![Skica očitavanja karata u autobusu](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/03232627-b46a-4ac7-8f04-db72df4d9616)
+
+
