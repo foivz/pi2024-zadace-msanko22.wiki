@@ -154,35 +154,28 @@ Izvor/Porijeklo | Dokument opisa problemske domene
 Identifikator |FZ-6
 -- | --
 Zahtjev | Sustav će omogućiti prikaz autobusnih linija i voznih redova na autobusnim stanicama za putnike.
-Obrazloženje | Prikaz informacija na stanicama olakšava putnicima planiranje putovanja.
+Obrazloženje | Omogućiti prikaz autobusnih linija i voznih redova na autobusnim stanicama za putnike kako bi olakšao planiranje putovanja i pružio korisne informacije o rasporedu dolazaka autobusa.
 Način   provjere | Informacije o autobusnim linijama i voznim redovima na stanicama vidljive svim korisnicima
 Prioritet   [1-5] | 1
 Izvor/Porijeklo | Dokument opisa problemske domene 
 
-Identifikator |
+Identifikator |FZ-7
 -- | --
-Zahtjev | 
-Obrazloženje | 
-Način   provjere | 
-Prioritet   [1-5] | 
-Izvor/Porijeklo | 
+Zahtjev | Sustav će omogućiti kupovinu karata putem kioska na autobusnim stanicama.
+Obrazloženje | Ova funkcionalnost omogućuje putnicima brzu i jednostavnu kupovinu karata bez potrebe za čekanjem u redu kod vozača.
+Način   provjere | Provjera se može izvršiti kroz simulaciju kupovine karata putem kioska te provjerom ispravnosti izdavanja karata i plaćanja.
+Prioritet   [1-5] | 2
+Izvor/Porijeklo | Dokument opisa problemske domene 
 
 
-Identifikator |
+Identifikator |FZ-8
 -- | --
-Zahtjev | 
-Obrazloženje | 
-Način   provjere | 
-Prioritet   [1-5] | 
-Izvor/Porijeklo | 
+Zahtjev | Sustav će omogućiti očitavanje karata putnika na ulazu u autobus putem uređaja za skeniranje karata.
+Obrazloženje | Ova funkcionalnost omogućuje automatsku verifikaciju karata putnika radi ubrzanja procesa ukrcavanja te također pomaže u iskazivanju statistike o broju ljudi u autobusu u koje vrijeme.
+Način   provjere | Provjera se može izvršiti kroz simulaciju očitavanja karata putnika te provjerom ispravnosti skeniranja karata.
+Prioritet   [1-5] | 2
+Izvor/Porijeklo | Dokument opisa problemske domene 
 
-Identifikator | Jedinstveni identifikator zahtjeva.
--- | --
-Zahtjev | Opis zahtjeva u obliku „Sustav će   omogućiti <funkcionalnost> <objekt> uz <ograničenja>“.   Stil pisanja treba biti ujednačen. Prilikom formulacije vodite se prihvaćenim   smjernicama za definiranje zahtjeva, kao npr. onima navedenim u INCOSE   Smjernicama za pisanje zahtjeva.
-Obrazloženje | Obrazloženje zašto zahtjev   postoji/zašto je potreban.
-Način   provjere | Kriterij provjere ili testni scenarij   koji će omogućiti utvrđivanje je li zahtjev ispunjen ili nije.
-Prioritet   [1-5] | Prioritet zahtjeva (1 – najveći   prioritet, 5 najmanji prioritet)
-Izvor/Porijeklo | Naziv dokumenta kojim je zahtjev   propisan ili dionika koji je podnio zahtjev.
 
 ### 3.1. Dinamika realizacije zahtjeva
 
