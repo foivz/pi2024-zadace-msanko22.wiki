@@ -109,6 +109,14 @@ Softversko rješenje „Gradski prijevoz Varaždin“ je podložan promjenama. S
 Nema potrebe za elaboracijom dodatnih aspekata.
 
 ## 3. Funkcionalni zahtjevi
+Identifikator | FZ-1
+-- | --
+Zahtjev | Sustav će omogućiti definiranje vozila u voznom parku
+Obrazloženje | Ova funkcionalnost omogućuje tvrtki da efikasno upravlja svojim vozilima te osigura ažuriranost podataka o njihovom stanju i dostupnosti.
+Način   provjere | Provjera se može izvršiti kroz sustavski test koji simulira unos, izmjenu i brisanje vozila te provjerava jesu li promjene ispravno pohranjene u bazu podataka.
+Prioritet   [1-5] | 1
+Izvor/Porijeklo | Dokument opisa problemske domene 
+
 Identifikator | Jedinstveni identifikator zahtjeva.
 -- | --
 Zahtjev | Opis zahtjeva u obliku „Sustav će   omogućiti <funkcionalnost> <objekt> uz <ograničenja>“.   Stil pisanja treba biti ujednačen. Prilikom formulacije vodite se prihvaćenim   smjernicama za definiranje zahtjeva, kao npr. onima navedenim u INCOSE   Smjernicama za pisanje zahtjeva.
