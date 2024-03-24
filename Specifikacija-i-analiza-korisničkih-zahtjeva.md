@@ -21,16 +21,40 @@ Očekuje se da će "Gradski prijevoz Varaždin" donijeti niz dobrobiti i unaprje
 ### 1.3. Definicije, akronimi i skraćenice
 
 Gradski prijevoz Varaždin – Naziv softverskog rješenja za upravljanja gradskim prijevozom putnika, uz kojeg dolaze i nastavci poput 1.0 ili 2.0 koji ukazuju na verziju rješenja.
-
 Bus – Skraćenica za autobus, koristi se na mjestima u tekstu gdje je prikladno 
-
 VR – vozni red
-
 Gradski autobusi Varaždin – Naziv tvrtke koja se baci gradskim prijevozom u gradu Varaždinu nad kojom se provodi digitalizacija.
+DBMS - Sustavi za upravljanje bazama podataka su softverski sustavi koji se koriste za pohranjivanje, dohvaćanje i pokretanje upita za podatke
+API - Sučelje za programiranje aplikacija je način na koji dva ili više računalnih programa ili komponenti međusobno komuniciraj
+
+HTTPS - Zaštićeni protokol prijenosa hiperteksta (HTTPS) je sigurna verzija HTTP-a , koji je primarni protokol koji se koristi za slanje podataka između web-preglednika i web-mjesta.
+
+Bluetooth - Bluetooth je standard bežične tehnologije kratkog dometa koji se koristi za razmjenu podataka između fiksnih i mobilnih uređaja na kratkim udaljenostima i izgradnju osobnih mreža (PAN).
+
+TCP -  Prijenosni protokol koji se koristi povrh IP-a kako bi se osigurao pouzdan prijenos paketa.
+
+Wi-Fi -  Bežični mrežni protokol temeljen na standardu IEEE 802.11
+
+NFC - Bežična tehnologija prijenosa podataka na male udaljenost
+
+Sl. - kratica za slično
+
+Npr. - skraćenica za na primjer
+
 
 ### 1.4. Reference
-1. "830-1998 - IEEE Recommended Practice for Software Requirements Specifications.” IEEE, 1998. [Online]. Available: http://ieeexplore.ieee.org/servlet/opac?punumber=5841 
-2. Dokument opisa problemske domene 
+1.	“830-1998 - IEEE Recommended Practice for Software Requirements Specifications.” IEEE, 1998. [Online]. Available: http://ieeexplore.ieee.org/servlet/opac?punumber=5841 
+2.	Dokument opisa problemske domene 
+3.	DBMS, [Online].Available: https://www.appdynamics.com/topics/database-management-systems#:~:text=Optimizing%20database%20performance-,What%20is%20DBMS%3F,delete%20data%20in%20the%20database.
+4.	API [Online] .Available: https://en.wikipedia.org/wiki/API 
+5.	HTTPS [Online]. Available: https://www.cloudflare.com/learning/ssl/what-is-https/ 
+6.	Bluetooth [Online] .Available: https://en.wikipedia.org/wiki/Bluetooth 
+7.	TCP [Online] .Available: https://www.khanacademy.org/computing/computers-and-internet/xcae6f4a7ff015e7d:the-internet/xcae6f4a7ff015e7d:transporting-packets/a/transmission-control-protocol--tcp#:~:text=The%20Transmission%20Control%20Protocol%20(TCP,duplicate%20packets%2C%20and%20corrupted%20packets. 
+8.	Wi-Fi [Online] .Available: https://en.wikipedia.org/wiki/Wi-Fi 
+9.	Varaždin u brojkama [Online] .Available: https://varazdin.hr/varazdin-u-brojkama/ 
+10.	NFC [Online]. Available: https://www.mobis.hr/blog/savjeti/sto-nfc-mobitelu-i-kako-se-koristi-182/ 
+11.	GDPR[Online]. Available: https://gdpr-info.eu/ 
+
 
 ### 1.5. Struktura dokumenta
 U **poglavlju 2** detaljno ćemo analizirati softversko rješenje "Gradski prijevoz Varaždin", kontekst njegove primjene te interakciju s korisnicima, drugim sustavima, softverskim rješenjima, hardverom i komunikacijskim tehnologijama. Nadalje, pružit ćemo sažet opis osnovnih funkcionalnosti ovog softvera, profil korisnika koji će ga koristiti te potencijalna ograničenja koja mogu utjecati na razvoj ove aplikacije. Ova analiza će obuhvatiti obje verzije softvera.
@@ -45,17 +69,39 @@ U **poglavlju 5** ćemo prikazati način interakcije korisnika s "Gradski prijev
 ## 2. Općeniti opis
 
 ### 2.1. Perspektiva proizvoda
+Gradski prijevoz Varaždin je osmišljen kao samostalno softversko rješenje za upravljanje gradskim prijevozom putnika u gradu Varaždinu. Ono je zamjena za postojeći sustav vođenja poslova na papiru. Planirane su više verzije softvera, počevši s inačicom "Gradski prijevoz Varaždin 1.0", koja će se fokusirati na digitalizaciju postojećih sustava. U kasnijim verzijama, kao što je "Gradski prijevoz Varaždin 2.0", planirana je integracija s različitim hardverskim rješenjima, poput kioska za prodaju karata i uređaja za skeniranje karata u autobusima.
+
+Softversko rješenje bi se sastojalo od glavnog dijela gdje bi se radnicima, koji rade na kontroli i upravljanju autobusima i linijama,  u uredu tvrtke Gradski autobusi Varaždin. Oni bi koristili DBMS  za pohranu, upravljanje i manipulaciju podacima unutar baze podataka. Što je ključni dio sustava za pohranu podataka koji omogućava učinkovito upravljanje velikim količinama podataka i pristup tim podacima putem različitih upita i operacija. Softversko rješenje sadrži i korisničko sučelje (web aplikacija i mobilna aplikacija). Za web stranicu pomogli bi nam API koji bi onda pokazivao potrebne podatke iz baze korisnicima. Pritom bi se koristio HTTPS protokol za sigurnu komunikaciju između korisničkih aplikacija i API-ja.
+
+U kasnijim verzijama tj. "Gradski prijevoz Varaždin 2.0", biti će ostvarena integracija s hardverom kroz različite komunikacijske tehnologije poput bluetootha i TCP-a, kako bi se omogućila komunikacija između kioska za prodaju karata, uređaja za skeniranje karata i centralnog sustava. Kiosk za karte bi također mogao koristiti NFC tehnologiju za kupnju karata. Također će se dolaziti do lokacije autobusa pomoći Wi-Fi-a, te će se uvesti senzori za praćenje putnika.
+
 
 ### 2.2. Funkcije proizvoda
+Glavne funkcije softverskog rješenja:
+* Definiranje vozila u voznom parku poduzeća
+* Definiranje autobusnih stanica
+* Definiranje voznih linija i voznog reda
+* Praćenje lokacije autobusa
+* Ispis informacija o voznom parku, stanicama, linijama i voznim redovima
+* Prikaz autobusnih linija i voznih redova na autobusnim stanicama
+* Omogućavanje kupovine karata putem kioska na autobusnim stanicama
+* Očitavanje karata putnika na ulazu u autobus putem uređaja za skeniranje karata
+
 
 ### 2.3. Karakteristike korisnika
+Softversko rješenje ima dva dijela, a to su dio za radnike tvrtke Gradski autobusi Varaždin koji imaju ulogu admina i dio za putnike koji se voze autobusima tvrtke Gradski autobusi Varaždin. Putnici imaju ulogu korisnika. Prema informacijama sa [9] prosječna dob u Varaždinu je 42,5 godina, što znači da je populacija ljudi koja će rabiti softversko rješenja u srednjim prema starijim godinama života. Ali Varaždin je poznat po tome što je studentski grad jer svake godine veliki broj studenata regije i šire dolazi u Varaždin na studentsko obrazovanje. Tako da informatička pismenost ne bi trebala biti problem. Ostali učesnici koji bi koristili naše rješenje bi trebali biti dovoljno informatički pismeni jer rješenje ne traži previše znanja s tog područja. A zahtjevnije radnje s softverskim rješenjem će obavljati radnici tvrtke Gradski autobusi Varaždin koji su završili dovoljnu razinu obrazovanja da bi se time bavili.
 
 ### 2.4. Ograničenja
+Softversko rješenje „Gradski prijevoz Varaždin“ u verziji 1.0 ne radi sa privatnim informacijama klijenata, ali u verziji 2.0 uvodom kioska za kupnju karata dovodi se u kontakt sa privatnim informacijama korisnika ( broj kartice i sl.). Ti podatci su podložni GDPR [11] odredbama te je potrebno osigurati da samo ovlaštene osobe (odabrani radnici tvrtke Gradski autobusi Varaždin) imaju pristup navedenim podatcima. Naravno treba se paziti i implementirati sigurnosnu politiku i razne procedura kako bi se osigurala zaštita osjetljivih informacija o putnicima i poslovnih podataka tvrtke. Kao primjer navodim već spomenuti HTTPS protokol kada korisnici koriste rješenje preko web stranice. Neka još moguća ograničenja:
+* Sigurnost softverskog rješenja je od ključne važnosti s obzirom na osjetljive poslovne procese poput vožnje autobusa i prikupljanja podataka o putnicima, kako bi se spriječili incidenti poput neovlaštenog pristupa ili zloupotrebe podataka.
+* Uvođenje kioska za kupnju karata na autobusnim stanicama zahtijeva pažljivo razmatranje hardverskih ograničenja kao što su baterija, memorija, procesor i povezanost kako bi se osiguralo optimalno funkcioniranje uređaja.
+
 
 ### 2.5. Pretpostavke i ovisnosti
+Softversko rješenje „Gradski prijevoz Varaždin“ je podložan promjenama. Sustav prikuplja informacije svakog dana vezane za broj putnika, vozni red, broj buseva… Nakon određenog vremena na temelju prikupljenih informacija vidjeti će se treba li doći do određenih promjena. Naravno tu je stalno pitanje o promjena na zakonskoj regulativi o npr. obrada sobnih podataka ili sigurnosni standardi. Konstantnim napretkom tehnologije pretpostavljamo da može doći do novih verzija API-eva, također možemo gledat napredak može rezultirati novim metodama ili alatima koji bi mogli unaprijediti ili zamijeniti postojeće hardverske komponente. Također može doći do hardverskih i softverskih poteškoća na kioscima za kupnju karata i svim sličnim slučajevima.
 
 ### 2.6. Ostalo
-
+Nema potrebe za elaboracijom dodatnih aspekata.
 
 ## 3. Funkcionalni zahtjevi
 Identifikator | Jedinstveni identifikator zahtjeva.
