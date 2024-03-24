@@ -24,28 +24,41 @@ Gradski prijevoz Varaždin – Naziv softverskog rješenja za upravljanja gradsk
 
 Bus – Skraćenica za autobus, koristi se na mjestima u tekstu gdje je prikladno 
 
-VR – vozni red
+VR – Skraćenica za vozni red, tablica ili raspored koji prikazuje vrijeme dolaska i odlaska autobusa na određenim stajalištima ili stanicama.
 
 Gradski autobusi Varaždin – Naziv tvrtke koja se baci gradskim prijevozom u gradu Varaždinu nad kojom se provodi digitalizacija.
 
-DBMS - Sustavi za upravljanje bazama podataka su softverski sustavi koji se koriste za pohranjivanje, dohvaćanje i pokretanje upita za podatke
+DBMS - Sustavi za upravljanje bazama podataka (Database Management System) su softverski sustavi koji se koriste za pohranjivanje, dohvaćanje i pokretanje upita za podatke
 
-API - Sučelje za programiranje aplikacija je način na koji dva ili više računalnih programa ili komponenti međusobno komuniciraj
+API - Sučelje za programiranje aplikacija (Application Programming Interface) je način na koji dva ili više računalnih programa ili komponenti međusobno komuniciraj
 
-HTTPS - Zaštićeni protokol prijenosa hiperteksta (HTTPS) je sigurna verzija HTTP-a , koji je primarni protokol koji se koristi za slanje podataka između web-preglednika i web-mjesta.
+HTTPS - Zaštićeni protokol prijenosa hiperteksta (Hypertext Transfer Protocol Secure) je sigurna verzija HTTP-a , koji je primarni protokol koji se koristi za slanje podataka između web-preglednika i web-mjesta.
 
 Bluetooth - Bluetooth je standard bežične tehnologije kratkog dometa koji se koristi za razmjenu podataka između fiksnih i mobilnih uređaja na kratkim udaljenostima i izgradnju osobnih mreža (PAN).
 
-TCP -  Prijenosni protokol koji se koristi povrh IP-a kako bi se osigurao pouzdan prijenos paketa.
+TCP -  Prijenosni protokol (Transmission Control Protocol) koji se koristi povrh IP-a kako bi se osigurao pouzdan prijenos paketa.
 
 Wi-Fi -  Bežični mrežni protokol temeljen na standardu IEEE 802.11
 
-NFC - Bežična tehnologija prijenosa podataka na male udaljenost
+NFC - Bežična tehnologija (Near Field Communication) prijenosa podataka na male udaljenost
 
 Sl. - kratica za slično
 
 Npr. - skraćenica za na primjer
 
+Stanica/Stajalište - Mjesto na kojem se autobusi zaustavljaju kako bi putnici ušli ili izašli. Stanice/stajališta su točke na rutama javnog prijevoza.
+
+Sučelje - Točka interakcije između sustava i korisnika, ili između različitih dijelova sustava. To može biti grafičko korisničko sučelje (GUI) ili programsko sučelje (API).
+
+Protokol - Pravila koja definiraju način komunikacije između dva ili više uređaja ili sustava. U kontekstu računalstva, protokoli određuju format i redoslijed podataka koji se razmjenjuju između uređaja.
+
+Vozni park - Skup autobusa ili vozila kojima upravlja prijevozna tvrtka.
+
+Linija - Ruta kojom se autobus kreće od početne do krajnje stanice, obično s određenim stajalištima duž rute.
+
+Kiosk -  Samouslužni uređaj na autobusnoj stanici koji omogućuje putnicima kupnju karata prije ukrcavanja na autobus.
+
+Čitač karata - Uređaj postavljen na ulazu autobusa koji omogućuje putnicima da sami očitaju karte pri ulasku.
 
 ### 1.4. Reference
 1.	“830-1998 - IEEE Recommended Practice for Software Requirements Specifications.” IEEE, 1998. [Online]. Available: http://ieeexplore.ieee.org/servlet/opac?punumber=5841 
@@ -214,7 +227,7 @@ U narednim verzijama tj. u verziji 2.0 planirana je realizacija ostalih zahtjeva
 ## 4. Nefunkcionalni zahtjevi
 
 ### 4.1. Izgled softvera
-* **NFZ - 1**Sustav će interakciju s korisnikom provoditi preko grafičkog sučelja kako bi se osigurala intuitivnost i korisničko iskustvo prilikom praćenja vozila i pregleda voznih redova.
+* **NFZ - 1** Sustav će interakciju s korisnikom provoditi preko grafičkog sučelja kako bi se osigurala intuitivnost i korisničko iskustvo prilikom praćenja vozila i pregleda voznih redova.
 * **NFZ – 2** Sustav će pratiti formalan/korporativni stil grafičkog sučelja radi održavanja koherentnosti s identitetom i imidžom tvrtke Gradski autobusi Varaždin.
 
 ### 4.2. Performanse softvera
