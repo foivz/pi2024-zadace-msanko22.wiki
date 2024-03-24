@@ -19,8 +19,10 @@ Očekuje se da će "Gradski prijevoz Varaždin" donijeti niz dobrobiti i unaprje
 ### 1.3. Definicije, akronimi i skraćenice
 
 Gradski prijevoz Varaždin – Naziv softverskog rješenja za upravljanja gradskim prijevozom putnika, uz kojeg dolaze i nastavci poput 1.0 ili 2.0 koji ukazuju na verziju rješenja.
+
 Bus – Skraćenica za autobus, koristi se na mjestima u tekstu gdje je prikladno 
 VR – vozni red
+
 Gradski autobusi Varaždin – Naziv tvrtke koja se baci gradskim prijevozom u gradu Varaždinu nad kojom se provodi digitalizacija.
 
 ### 1.4. Reference
@@ -29,10 +31,12 @@ Gradski autobusi Varaždin – Naziv tvrtke koja se baci gradskim prijevozom u g
 
 ### 1.5. Struktura dokumenta
 U **poglavlju 2** detaljno ćemo analizirati softversko rješenje "Gradski prijevoz Varaždin", kontekst njegove primjene te interakciju s korisnicima, drugim sustavima, softverskim rješenjima, hardverom i komunikacijskim tehnologijama. Nadalje, pružit ćemo sažet opis osnovnih funkcionalnosti ovog softvera, profil korisnika koji će ga koristiti te potencijalna ograničenja koja mogu utjecati na razvoj ove aplikacije. Ova analiza će obuhvatiti obje verzije softvera.
+
 U  **poglavlju 3** precizno ćemo definirati funkcionalne zahtjeve za "Gradski prijevoz Varaždin" na razini detalja koja omogućuje dizajnerima i programerima da započnu s planiranjem i implementacijom rješenja. Osim toga, ovaj dio će pružiti osnovu za testere kako bi osmislili testne slučajeve.
 
 U **poglavlju 4** detaljno ćemo definirati nefunkcionalne zahtjeve za "Gradski prijevoz Varaždin", koji će biti ključni za arhitektonski dizajn, odabir tehnoloških rješenja i pristupa implementaciji. Ovi zahtjevi bit će bitni smjernici za dizajnere i programere tijekom procesa razvoja softvera.
-U poglavlju 5 ćemo prikazati način interakcije korisnika s "Gradski prijevoz Varaždin" kroz skicu grafičkog korisničkog sučelja.
+
+U **poglavlju 5** ćemo prikazati način interakcije korisnika s "Gradski prijevoz Varaždin" kroz skicu grafičkog korisničkog sučelja.
 
 
 ## 2. Općeniti opis
