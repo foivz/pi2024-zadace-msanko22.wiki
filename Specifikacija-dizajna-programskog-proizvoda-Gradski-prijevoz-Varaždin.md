@@ -25,8 +25,8 @@ Preduvjet | Preduvjet za ispunjenje
 Stanje sustava nakon uspješnog izvršenja | stanje 1
 Iznimke | iznimka 1
 Stanje sustava nakon pojave iznimke | iznimka 2
-Standardni proces | <br> 1. bok1 <br> 2. bok2
-Alternativni proces | A. proces
+Standardni proces |  (1) prvi <br> (2) drugi  <br> (3) treći
+Alternativni proces | (1) prvi <br> (2) drugi  <br> (3) treći
 
 
 #### 2.2.2. Skice ekrana uključenih u UC1
