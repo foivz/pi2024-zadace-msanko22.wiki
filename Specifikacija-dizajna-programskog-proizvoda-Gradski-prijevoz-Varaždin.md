@@ -25,7 +25,7 @@ Preduvjet | Preduvjet za ispunjenje
 Stanje sustava nakon uspješnog izvršenja | stanje 1
 Iznimke | iznimka 1
 Stanje sustava nakon pojave iznimke | iznimka 2
-Standardni proces | 1. bok1
+Standardni proces | <br> 1. bok1 <br> 2. bok2
 Alternativni proces | A. proces
 
 
