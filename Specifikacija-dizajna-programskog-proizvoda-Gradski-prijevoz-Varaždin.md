@@ -1,6 +1,15 @@
 # Specifikacija dizajna programskog proizvoda Gradski prijevoz Varaždin
 ### 2.1. Opis slučajeva korištenja
-U nastavku je prikazan dijagram slučajeva korištenja svih funkcionalnih zahtjeva programskog proizvoda Gradski prijevoz Varaždin. 
+U nastavku je prikazan dijagram slučajeva korištenja svih funkcionalnih zahtjeva programskog proizvoda Gradski prijevoz Varaždin. Dijagram se sastoji od dvije uloge i 8 slučajeva korištenja. 2 slučajeva korištenja će detaljnije biti obrađeni u sljedećim poglavljima dokumenta. Funkcionalni zahtjevi su zapisani u skraćenom obliku radi preglednosti, ali i dalje zadržavaju svoju razumljivost. Funkcionalni zahtjevi su:
+
+- FZ-1 Sustav će omogućiti definiranje vozila u voznom parku.
+Sustav će omogućiti definiranje autobusnih stanica uz mogućnost unosa, izmjene i brisanja stanica.
+Sustav će omogućiti definiranje voznih linija i voznog reda.
+Sustav će omogućiti praćenje lokacije autobusa u stvarnom vremenu.
+Sustav će omogućiti ispis informacija o voznom parku, stanicama, linijama i voznim redovima.
+Sustav će omogućiti prikaz autobusnih linija i voznih redova na autobusnim stanicama za putnike.
+Sustav će omogućiti kupovinu karata putem kioska na autobusnim stanicama.
+Sustav će omogućiti očitavanje karata putnika na ulazu u autobus putem uređaja za skeniranje karata.
 
 ### 2.2. Specifikacija slučaja korištenja <naziv UC1>
 
