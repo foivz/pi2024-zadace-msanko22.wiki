@@ -1,5 +1,6 @@
 # Specifikacija dizajna programskog proizvoda Gradski prijevoz Varaždin
 ### 2.1. Opis slučajeva korištenja
+U nastavku je prikazan dijagram slučajeva korištenja svih funkcionalnih zahtjeva programskog proizvoda Gradski prijevoz Varaždin. 
 
 ### 2.2. Specifikacija slučaja korištenja <naziv UC1>
 
