@@ -39,15 +39,29 @@ Alternativni proces | (1) prvi <br> (2) drugi  <br> (3) treći
 
 ### 2.3. Specifikacija slučaja korištenja <naziv UC2>
 
-#### 2.3.1. Detaljna specifikacija UC1
+#### 2.3.1. Detaljna specifikacija UC2
 
-#### 2.3.2. Skice ekrana uključenih u UC1
+Naziv| Opis
+-- | --
+Naziv | Naziv zahtjeva
+Kratki opis | opis 1
+Sudionici | Tko sudjeluje
+Okidači | Koji je okidač
+Preduvjet | Preduvjet za ispunjenje
+Stanje sustava nakon uspješnog izvršenja | stanje 1
+Iznimke | iznimka 1
+Stanje sustava nakon pojave iznimke | iznimka 2
+Standardni proces |  (1) prvi <br> (2) drugi  <br> (3) treći
+Alternativni proces | (1) prvi <br> (2) drugi  <br> (3) treći
 
-#### 2.3.3. Dijagram slijeda UC1
 
-#### 2.3.4. Dijagram aktivnosti UC1
+#### 2.3.2. Skice ekrana uključenih u UC2
 
-#### 2.3.5. Dijagram klasa UC1
+#### 2.3.3. Dijagram slijeda UC2
+
+#### 2.3.4. Dijagram aktivnosti UC2
+
+#### 2.3.5. Dijagram klasa UC2
 
 ### 2.4. Kompletan dijagram klasa
 
