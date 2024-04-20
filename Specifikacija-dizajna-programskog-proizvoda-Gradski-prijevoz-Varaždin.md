@@ -43,16 +43,16 @@ Alternativni proces | (1) prvi <br> (2) drugi  <br> (3) treći
 
 Naziv| Opis
 -- | --
-Naziv | Naziv zahtjeva
-Kratki opis | opis 1
-Sudionici | Tko sudjeluje
-Okidači | Koji je okidač
-Preduvjet | Preduvjet za ispunjenje
+Naziv | Prikaz autobusnih linija i voznih linija redova na autobusnim stanicama za putnike(FZ-6)
+Kratki opis | Omogućuje prikaz autobusnih linija i voznih redova na autobusnim stanicama za putnike, u obliku info panela,  kako bi olakšao planiranje putovanja i pružio korisne informacije o rasporedu dolazaka autobusa.
+Sudionici | Korisnik
+Okidači | Dolazak korisnika na stanicu
+Preduvjet | Dolazak korisnika na stanicu
 Stanje sustava nakon uspješnog izvršenja | stanje 1
-Iznimke | iznimka 1
+Iznimke | Korisnik ne dolazi na autobusnu stanicu 
 Stanje sustava nakon pojave iznimke | iznimka 2
-Standardni proces |  (1) prvi <br> (2) drugi  <br> (3) treći
-Alternativni proces | (1) prvi <br> (2) drugi  <br> (3) treći
+Standardni proces |  (1) Korisnik dolazi na autobusnu stanicu (2) Korisnik pleda informacije koje su mu potrebne za planiranje putovanja  <br> (3) Korisnik zna kuda, kamo i kako ići.
+Alternativni proces | (1) Korisnik ne dolazi na autobusnu stranicu <br> (2) Korisni neće vidjeti informacije vezane uz autobusni promet 
 
 
 #### 2.3.2. Skice ekrana uključenih u UC2
