@@ -26,9 +26,9 @@ Stanje sustava nakon uspješnog izvršenja | stanje 1
 Iznimke | iznimka 1
 Stanje sustava nakon pojave iznimke | iznimka 2
 Standardni proces | 
-(1) bok1  
-(2) bok2
-(3) bok3 
+1. bok1  
+2. bok2
+3. bok3
 Alternativni proces | A. proces
 
 
