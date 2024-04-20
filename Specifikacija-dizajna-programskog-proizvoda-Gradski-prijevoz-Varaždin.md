@@ -56,6 +56,7 @@ Alternativni proces | (1) Korisnik ne dolazi na autobusnu stranicu <br> (2) Kori
 
 
 #### 2.3.2. Skice ekrana uključenih u UC2
+![Skica prikaza autobusnih linija i voznih redova na autobusnim stanicama](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/4217168d-d755-47d9-a273-bb8abaa313b2)
 
 #### 2.3.3. Dijagram slijeda UC2
 
