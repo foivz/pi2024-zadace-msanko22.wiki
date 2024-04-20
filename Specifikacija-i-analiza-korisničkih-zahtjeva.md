@@ -253,7 +253,7 @@ U narednim verzijama tj. u verziji 2.0 planirana je realizacija ostalih zahtjeva
 ### 5.2. Skica definiranja autobusnih stanica
 ![Skica definiranja autobusnih stanica](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/ab2c62b4-18dc-4a45-95a4-e694c2ec71bc)
 
-### 5.3. Skica definiranja veznih linija
+### 5.3. Skica definiranja voznih linija
 ![Skica definiranja voznih linija i voznog reda](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/28641f55-a1c4-41f4-bc82-421fda338634)
 
 ### 5.4. Skica definiranja voznog reda
