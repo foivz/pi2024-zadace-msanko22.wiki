@@ -15,6 +15,20 @@ U nastavku je prikazan dijagram slučajeva korištenja svih funkcionalnih zahtje
 
 #### 2.2.1. Detaljna specifikacija UC1
 
+Naziv| Opis
+-- | --
+Naziv | Naziv zahtjeva
+Kratki opis | opis 1
+Sudionici | Tko sudjeluje
+Okidači | Koji je okidač
+Preduvjet | Preduvjet za ispunjenje
+Stanje sustava nakon uspješnog izvršenja | stanje 1
+Iznimke | iznimka 1
+Stanje sustava nakon pojave iznimke | iznimka 2
+Standardni proces | S. proces
+Alternativni proces | A. proces
+
+
 #### 2.2.2. Skice ekrana uključenih u UC1
 
 #### 2.2.3. Dijagram slijeda UC1
