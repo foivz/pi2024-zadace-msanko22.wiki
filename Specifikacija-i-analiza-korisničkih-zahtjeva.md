@@ -135,7 +135,7 @@ Izvor/Porijeklo | Dokument opisa problemske domene
 
 Identifikator |FZ-2
 -- | --
-Zahtjev | Sustav će omogućiti definiranje autobusnih stanica uz ažuriranja.
+Zahtjev | Sustav će omogućiti definiranje autobusnih stanica uz mogućnost ažuriranja.
 Obrazloženje | Ova funkcionalnost omogućuje precizno definiranje lokacija autobusnih stajališta kako bi putnici mogli jasno vidjeti raspored dolazaka autobusa na određenu stanicu.
 Način   provjere | Provjera se može izvršiti provjerom mogućnosti unosa, izmjene i brisanja stanica putem korisničkog sučelja sustava.
 Prioritet   [1-5] | 1
