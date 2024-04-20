@@ -3,7 +3,7 @@
 U nastavku je prikazan dijagram slučajeva korištenja svih funkcionalnih zahtjeva programskog proizvoda Gradski prijevoz Varaždin. Dijagram se sastoji od dvije uloge i 9 slučajeva korištenja. 2 slučajeva korištenja će detaljnije biti obrađeni u sljedećim poglavljima dokumenta. Funkcionalni zahtjevi su zapisani u skraćenom obliku radi preglednosti, ali i dalje zadržavaju svoju razumljivost. Funkcionalni zahtjevi su:
 
 - FZ-1 Sustav će omogućiti definiranje vozila u voznom parku.
-- FZ-2 Sustav će omogućiti definiranje autobusnih stanica uz mogućnost unosa, izmjene i brisanja stanica.
+- FZ-2 Sustav će omogućiti definiranje autobusnih stanica uz mogućnost ažuriranja.
 - FZ-3 Sustav će omogućiti definiranje voznih linija.
 - FZ-4 Sustav će omogućiti definiranje voznog reda.
 - FZ-5 Sustav će omogućiti praćenje lokacije autobusa u stvarnom vremenu.
