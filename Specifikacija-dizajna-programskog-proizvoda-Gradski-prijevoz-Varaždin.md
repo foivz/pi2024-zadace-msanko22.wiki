@@ -3,13 +3,13 @@
 U nastavku je prikazan dijagram slučajeva korištenja svih funkcionalnih zahtjeva programskog proizvoda Gradski prijevoz Varaždin. Dijagram se sastoji od dvije uloge i 8 slučajeva korištenja. 2 slučajeva korištenja će detaljnije biti obrađeni u sljedećim poglavljima dokumenta. Funkcionalni zahtjevi su zapisani u skraćenom obliku radi preglednosti, ali i dalje zadržavaju svoju razumljivost. Funkcionalni zahtjevi su:
 
 - FZ-1 Sustav će omogućiti definiranje vozila u voznom parku.
-Sustav će omogućiti definiranje autobusnih stanica uz mogućnost unosa, izmjene i brisanja stanica.
-Sustav će omogućiti definiranje voznih linija i voznog reda.
-Sustav će omogućiti praćenje lokacije autobusa u stvarnom vremenu.
-Sustav će omogućiti ispis informacija o voznom parku, stanicama, linijama i voznim redovima.
-Sustav će omogućiti prikaz autobusnih linija i voznih redova na autobusnim stanicama za putnike.
-Sustav će omogućiti kupovinu karata putem kioska na autobusnim stanicama.
-Sustav će omogućiti očitavanje karata putnika na ulazu u autobus putem uređaja za skeniranje karata.
+- FZ-2 Sustav će omogućiti definiranje autobusnih stanica uz mogućnost unosa, izmjene i brisanja stanica.
+- FZ-3 Sustav će omogućiti definiranje voznih linija i voznog reda.
+- FZ-4 Sustav će omogućiti praćenje lokacije autobusa u stvarnom vremenu.
+- FZ-5 Sustav će omogućiti ispis informacija o voznom parku, stanicama, linijama i voznim redovima.
+- FZ-6 Sustav će omogućiti prikaz autobusnih linija i voznih redova na autobusnim stanicama za putnike.
+- FZ-7 Sustav će omogućiti kupovinu karata putem kioska na autobusnim stanicama.
+- FZ-8 Sustav će omogućiti očitavanje karata putnika na ulazu u autobus putem uređaja za skeniranje karata.
 
 ### 2.2. Specifikacija slučaja korištenja <naziv UC1>
 
