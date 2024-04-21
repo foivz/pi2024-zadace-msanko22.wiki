@@ -8,7 +8,7 @@ U nastavku je prikazan dijagram slučajeva korištenja svih funkcionalnih zahtje
 - FZ-4 Sustav će omogućiti definiranje voznog reda.
 - FZ-5 Sustav će omogućiti praćenje lokacije autobusa u stvarnom vremenu.
 - FZ-6 Sustav će omogućiti ispis informacija o voznom parku, stanicama, linijama i voznim redovima.
-- FZ-7 Sustav će omogućiti prikaz autobusnih linija i voznih redova na autobusnim stanicama za putnike.
+- FZ-7 Sustav će omogućiti prikaz autobusnih linija i voznih redova.
 - FZ-8 Sustav će omogućiti kupovinu karata putem kioska na autobusnim stanicama.
 - FZ-9 Sustav će omogućiti očitavanje karata putnika na ulazu u autobus putem uređaja za skeniranje karata.
 
@@ -19,6 +19,8 @@ U nastavku je prikazan dijagram slučajeva korištenja svih funkcionalnih zahtje
 ### 2.2. Specifikacija slučaja korištenja <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
 
 #### 2.2.1. Detaljna specifikacija <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
+U nastavku navedena je detaljna specifikacija za slučaj korištenja Definiranje autobusnih stanica uz mogućnost ažuriranja. Unutar tablice navedeni su naziv, kratak opis, sudionici, okidač, preduvjet, stanje sustava nakon izvršenja, iznimke, stanje sustava nakon pojave iznimke, standardni proces te alternativni proces.
+
 
 Naziv| Opis
 -- | --
@@ -68,33 +70,35 @@ U ovom dijelu prikazan je dijagram klasa za slučaj korištenja Definiranje auto
 
 ![Dijagram klasa 1](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/b1a4aa56-cfdd-45b6-a3d4-678943db86c3)
 
-### 2.3. Specifikacija slučaja korištenja <naziv UC2>
+### 2.3. Specifikacija slučaja korištenja <i> Prikaz autobusnih linija i voznih redova </i>
 
-#### 2.3.1. Detaljna specifikacija UC2
-U ovom dijelu navedena je detaljna specifikacija za slučaj korištenja Prikaz autobusnih linija i voznih redova. Unutar tablice opisa na
+#### 2.3.1. Detaljna specifikacija <i> Prikaz autobusnih linija i voznih redova </i>
+U nastavku navedena je detaljna specifikacija za slučaj korištenja Prikaz autobusnih linija i voznih redova. Unutar tablice navedeni su naziv, kratak opis, sudionici, okidač, preduvjet, stanje sustava nakon izvršenja, iznimke, stanje sustava nakon pojave iznimke, standardni proces te alternativni proces.
 
 Naziv| Opis
 -- | --
-Naziv | Prikaz autobusnih linija i voznih linija redova na autobusnim stanicama za putnike(FZ-6)
-Kratki opis | Omogućuje prikaz autobusnih linija i voznih redova na autobusnim stanicama za putnike, u obliku info panela,  kako bi olakšao planiranje putovanja i pružio korisne informacije o rasporedu dolazaka autobusa.
-Sudionici | Korisnik
-Okidači | Dolazak korisnika na stanicu
-Preduvjet | Dolazak korisnika na stanicu
-Stanje sustava nakon uspješnog izvršenja | stanje 1
-Iznimke | Korisnik ne dolazi na autobusnu stanicu 
-Stanje sustava nakon pojave iznimke | iznimka 2
-Standardni proces |  (1) Korisnik dolazi na autobusnu stanicu (2) Korisnik gleda informacije koje su mu potrebne za planiranje putovanja  <br> (3) Korisnik zna kuda, kamo i kako ići.
-Alternativni proces | (1) Korisnik ne dolazi na autobusnu stranicu <br> (2) Korisni neće vidjeti informacije vezane uz autobusni promet 
+Naziv | Prikaz autobusnih linija i voznih redova
+Kratki opis | Prikaz će biti u obliku izvještaja. Taj izvještaj kasnije omogućuje prikaz autobusnih linija i voznih redova na autobusnim stanicama za putnike, u obliku info panela, kako bi olakšao planiranje putovanja i pružio korisne informacije o rasporedu dolazaka autobusa.
+Sudionici | Zaposlenik
+Okidači | Zaposlenik pristupa generiranju izvještaja.
+Preduvjet | (1) Zaposlenik je prijavljen u sustav. <br> (2) Autobusne stanice su definirane u sustavu. <br> (3) Autobusne linije su definirane u sustavu <br> (4) Vozni red definiran u sustavu
+Stanje sustava nakon uspješnog izvršenja | Generiran je izvještaj koji se može postaviti na autobusnu stanicu.
+Iznimke | Zaposlenik ne želi generirati izvještaj
+Stanje sustava nakon pojave iznimke | Izvještaj nije kreiran
+Standardni proces |  (1) Zaposlenik zahtjeva generiranje izvještaja za određenu autobusnu stanicu, liniju i vozni red. <br> (2) Sustav započinje generiranje izvještaja  <br> (3) Sustav dohvaća informacije za odabrane kriterije. <br> (4) Sustav prikazuje informacije <br> (5) Zaposlenik traži ispis izvještaja <br> (3) Sustav ispisuje izvještaj <br> (6) Zaposlenik traži zatvaranje statističkog izvještaja. <br>(6) Sustav zatvara 
+ izvještaj.
+Alternativni proces | (1) Izvještaj neće biti generiran
 
 
-#### 2.3.2. Skice ekrana uključenih u UC2
+
+#### 2.3.2. Skice ekrana uključenih u <i> Prikaz autobusnih linija i voznih redova </i>
 ![Skica prikaza autobusnih linija i voznih redova na autobusnim stanicama](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/4217168d-d755-47d9-a273-bb8abaa313b2)
 
-#### 2.3.3. Dijagram slijeda UC2
+#### 2.3.3. Dijagram slijeda <i> Prikaz autobusnih linija i voznih redova </i>
 
-#### 2.3.4. Dijagram aktivnosti UC2
+#### 2.3.4. Dijagram aktivnosti <i> Prikaz autobusnih linija i voznih redova </i>
 
-#### 2.3.5. Dijagram klasa UC2
+#### 2.3.5. Dijagram klasa <i> Prikaz autobusnih linija i voznih redova </i>
 
 ### 2.4. Kompletan dijagram klasa
 
