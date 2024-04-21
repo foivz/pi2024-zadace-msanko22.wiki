@@ -12,7 +12,7 @@ U nastavku je prikazan dijagram slučajeva korištenja svih funkcionalnih zahtje
 - FZ-8 Sustav će omogućiti kupovinu karata putem kioska na autobusnim stanicama.
 - FZ-9 Sustav će omogućiti očitavanje karata putnika na ulazu u autobus putem uređaja za skeniranje karata.
 
-### 2.2. Specifikacija slučaja korištenja "<i>", "Definiranje autobusnih stanica uz mogućnost ažuriranja", "</i>",
+### 2.2. Specifikacija slučaja korištenja <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
 
 #### 2.2.1. Detaljna specifikacija Definiranje autobusnih stanica uz mogućnost ažuriranja
 
