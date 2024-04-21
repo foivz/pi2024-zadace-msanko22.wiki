@@ -12,6 +12,10 @@ U nastavku je prikazan dijagram slučajeva korištenja svih funkcionalnih zahtje
 - FZ-8 Sustav će omogućiti kupovinu karata putem kioska na autobusnim stanicama.
 - FZ-9 Sustav će omogućiti očitavanje karata putnika na ulazu u autobus putem uređaja za skeniranje karata.
 
+#### 2.1.1. Dijagram slučajeva korištenja
+
+![Glavni Use case](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/ba258776-bc5e-4c5b-8eae-ab16893fe07b)
+
 ### 2.2. Specifikacija slučaja korištenja <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
 
 #### 2.2.1. Detaljna specifikacija <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
@@ -42,9 +46,13 @@ Zaposlenik koristi obrazac za unos informacija o autobusnoj stanici. Ostale radn
 
 #### 2.2.4. Dijagram aktivnosti <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
 
-Dijagram aktivnosti srednje razine detalja za slučaj korištenja Definiranje autobusnih stanica uz mogućnost ažuriranja. U dijagramu aktivnosti uključeni su zaposlenik i sustav "gradski prijevoz Varaždin". Slučaj započinje aktivnosti zaposlenika koji
+Dijagram srednje razine detalja aktivnosti za slučaj korištenja Definiranje autobusnih stanica uz mogućnost ažuriranja prikazuje interakciju između zaposlenika i sustava "gradski prijevoz Varaždin". Proces počinje kada zaposlenik pristupa obrascu za definiranje autobusnih stanica. Nakon toga, zaposlenik unosi informacije o autobusnoj stanici i traži njihovo spremanje pritiskom na gumb "Upiši". Ako zaposlenik pritisne gumb "Odustani", forma za definiranje se zatvara.
+
+Sustav uspostavlja vezu s bazom podataka radi unosa informacija o autobusnoj stanici. Ako su unesene informacije ispravne, sustav ih sprema u bazu podataka, provjerava jesu li se podaci uspješno spremljeni te šalje povratnu poruku zaposleniku o uspješnosti spremanja.
 
 #### 2.2.5. Dijagram klasa <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
+
+U ovom dijelu prikazan je dijagram klasa za slučaj korištenja Definiranje autobusnih stanica uz mogućnost ažuriranja. Na dijagramu je definirano pet klasa od kojih he jedna apstraktna. Apstraktna klasa InformacijeoStranici sadrži sve ono što općenito vrijedi za svaku autobusnu stanicu. Klasa RepozitorijStanica sadrži instancu klase Stanica te su povezane vezom kompozicije. Također, ova klasa je povezana vezom agregacije  s klasom PristupBaziPOdataka. Klasa ObrazacZaDefiniranjeStanice i klasa RepozitorijStanica povezane su vezom agregacije. Ova klasa je istom vezom povezana i sa klasom Stanicam jer međusobno potvrđuju spremljenost podataka u bazi podataka. Klasom apstrakcije povezane su klase koje samo dohvaćaju instance druge klase, dok su vezom kompozicije povezane klase koje nastaju unutar već stvorene klase (Stanica nastaje unutar RepozitorijStanica).
 
 ### 2.3. Specifikacija slučaja korištenja <naziv UC2>
 
@@ -60,7 +68,7 @@ Preduvjet | Dolazak korisnika na stanicu
 Stanje sustava nakon uspješnog izvršenja | stanje 1
 Iznimke | Korisnik ne dolazi na autobusnu stanicu 
 Stanje sustava nakon pojave iznimke | iznimka 2
-Standardni proces |  (1) Korisnik dolazi na autobusnu stanicu (2) Korisnik pleda informacije koje su mu potrebne za planiranje putovanja  <br> (3) Korisnik zna kuda, kamo i kako ići.
+Standardni proces |  (1) Korisnik dolazi na autobusnu stanicu (2) Korisnik gleda informacije koje su mu potrebne za planiranje putovanja  <br> (3) Korisnik zna kuda, kamo i kako ići.
 Alternativni proces | (1) Korisnik ne dolazi na autobusnu stranicu <br> (2) Korisni neće vidjeti informacije vezane uz autobusni promet 
 
 
