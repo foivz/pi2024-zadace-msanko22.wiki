@@ -36,11 +36,13 @@ Skice ekrana za slučaj korištenja Definiranje autobusnih stanica uz mogućnost
 
 #### 2.2.3. Dijagram slijeda <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
 
-Dijagram slijeda razine dizajna prikazuje kako zaposlenik komunicira s sustavom prilikom definiranja autobusnih stanica s mogućnošću ažuriranja. U dijagramu su prikazane interakcije između instanci Zaposlenik (uloga), ObrazacZaDefiniranjeAutobusnihStanica (stereotip sustava), RepozitorijStanica (stereotip kontrole), Stanica (stereotip entiteta) i PristupBazipodataka (stereotip granice). Komunikacija se odvija putem poruka i odgovora između tih objekata.
+Dijagram slijeda razine dizajna prikazuje kako zaposlenik komunicira s sustavom prilikom definiranja autobusnih stanica s mogućnošću ažuriranja. Dijagram prikazuje interakciju zaposlenika i sustava uz prikaz interne komunikacije između objekata sustava. U dijagramu su prikazane interakcije između instanci Zaposlenik (uloga), ObrazacZaDefiniranjeAutobusnihStanica (stereotip sustava), RepozitorijStanica (stereotip kontrole), Stanica (stereotip entiteta) i PristupBazipodataka (stereotip granice). Komunikacija se odvija putem poruka i odgovora između tih objekata.
 
 Zaposlenik koristi obrazac za unos informacija o autobusnoj stanici. Ostale radnje poput dodavanja vozila, provjere ispravnosti i spremanja informacija odvijaju se interno unutar sustava. Nakon provjere unesenih informacija, stvara se objekt Stanica koji se zatim sprema u bazu podataka. Obavijest o uspješnom spremanju informacija šalje se zaposleniku putem entiteta Stanica. U slučaju da zaposlenik pritisne gumb "Odustani", informacije se neće spremiti u bazu podataka, a obrazac će se zatvoriti.
 
 #### 2.2.4. Dijagram aktivnosti <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
+
+Dijagram aktivnosti srednje razine detalja za slučaj korištenja Definiranje autobusnih stanica uz mogućnost ažuriranja. U dijagramu aktivnosti uključeni su zaposlenik i sustav "gradski prijevoz Varaždin". Slučaj započinje aktivnosti zaposlenika koji
 
 #### 2.2.5. Dijagram klasa <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
 
