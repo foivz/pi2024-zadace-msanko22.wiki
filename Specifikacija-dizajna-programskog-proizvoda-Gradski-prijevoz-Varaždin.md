@@ -12,9 +12,9 @@ U nastavku je prikazan dijagram slučajeva korištenja svih funkcionalnih zahtje
 - FZ-8 Sustav će omogućiti kupovinu karata putem kioska na autobusnim stanicama.
 - FZ-9 Sustav će omogućiti očitavanje karata putnika na ulazu u autobus putem uređaja za skeniranje karata.
 
-### 2.2. Specifikacija slučaja korištenja <naziv UC1>
+### 2.2. Specifikacija slučaja korištenja italic_text <- paste("<i>", "Definiranje autobusnih stanica uz mogućnost ažuriranja", "</i>", sep = "")
 
-#### 2.2.1. Detaljna specifikacija UC1
+#### 2.2.1. Detaljna specifikacija Definiranje autobusnih stanica uz mogućnost ažuriranja
 
 Naziv| Opis
 -- | --
@@ -30,7 +30,7 @@ Standardni proces |  (1) prvi <br> (2) drugi  <br> (3) treći
 Alternativni proces | (1) prvi <br> (2) drugi  <br> (3) treći
 
 
-#### 2.2.2. Skice ekrana uključenih u definiranje autobusnih stanica uz mogućnost ažuriranja
+#### 2.2.2. Skice ekrana uključenih u Definiranje autobusnih stanica uz mogućnost ažuriranja
 
 Skice ekrana za slučaj korištenja Definiranje autobusnih stanica uz mogućnost ažuriranja sastoje se od obrasca koji u sebi sadrži podatke o stanici (Broj stanice, Naziv/Adresa stanice, Dodatni opis, Br. perona na stanici, Linija, Kapacitet) te sadrži i gumbe za upis nove stanice  i gumba za odustajanje od radnje. Sustav tijekom unosa podataka provjerava njihovu točnost i postoji li navedena stanica u sustavu od ranije. Nakon završetka unosa, sustav prikazuje poruku o uspješnosti upisa stanice.
 
