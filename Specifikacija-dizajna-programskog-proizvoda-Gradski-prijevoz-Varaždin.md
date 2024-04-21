@@ -91,7 +91,12 @@ Alternativni proces | (1) Izvještaj neće biti generiran
 
 
 #### 2.3.2. Skice ekrana uključenih u <i> Prikaz autobusnih linija i voznih redova </i>
+
+![Izvještaj1](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/f1eaa149-6680-4073-b762-ece6eea0b375)
+![Izvještaj2](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/92c43043-55b4-4d50-aef0-06e6d13a0f21)
+
 ![Skica prikaza autobusnih linija i voznih redova na autobusnim stanicama](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/4217168d-d755-47d9-a273-bb8abaa313b2)
+![Izvještaj3](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/c2c9af1a-983f-4e7a-9fde-91e54896b5f6)
 
 #### 2.3.3. Dijagram slijeda <i> Prikaz autobusnih linija i voznih redova </i>
 
