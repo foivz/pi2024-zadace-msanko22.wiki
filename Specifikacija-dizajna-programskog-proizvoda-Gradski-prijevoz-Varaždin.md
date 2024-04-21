@@ -121,3 +121,8 @@ U ovom dijelu prikazan je dijagram aktivnosti srednje razine detalja za slučaj 
 
 
 ## 2.5. Kompletan model podataka (ERA dijagram)
+Prikazan je kompletan ERA model za slučajeve korištenja koji su bili detaljno analizirani. Općenito ERA model prikazuje entitete, njihove atribute i veze između entiteta. Sastoji se od 6 entiteta. A to su: (1) Baza Podataka <br> (2) Autobusne stanice <br> (3) Obrazac za definiranje autobusnih stanica <br> (4) Zaposlenik <br> (5) Obrazac za generiranje izvještaja <br> (6) Izvještaj  
+
+
+![ERA model1](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/ce73c645-8839-416b-8d9c-d535d5421160)
+
