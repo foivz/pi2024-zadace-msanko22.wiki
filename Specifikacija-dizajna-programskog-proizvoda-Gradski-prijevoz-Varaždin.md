@@ -51,15 +51,24 @@ Dijagram slijeda razine dizajna prikazuje kako zaposlenik komunicira s sustavom 
 
 Zaposlenik koristi obrazac za unos informacija o autobusnoj stanici. Ostale radnje poput dodavanja vozila, provjere ispravnosti i spremanja informacija odvijaju se interno unutar sustava. Nakon provjere unesenih informacija, stvara se objekt Stanica koji se zatim sprema u bazu podataka. Obavijest o uspješnom spremanju informacija šalje se zaposleniku putem entiteta Stanica. U slučaju da zaposlenik pritisne gumb "Odustani", informacije se neće spremiti u bazu podataka, a obrazac će se zatvoriti.
 
+![Dijagram slijeda UC1](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/5ca85f92-c800-425e-bfe5-860c96b95c2f)
+
+
 #### 2.2.4. Dijagram aktivnosti <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
 
 Dijagram srednje razine detalja aktivnosti za slučaj korištenja Definiranje autobusnih stanica uz mogućnost ažuriranja prikazuje interakciju između zaposlenika i sustava "gradski prijevoz Varaždin". Proces počinje kada zaposlenik pristupa obrascu za definiranje autobusnih stanica. Nakon toga, zaposlenik unosi informacije o autobusnoj stanici i traži njihovo spremanje pritiskom na gumb "Upiši". Ako zaposlenik pritisne gumb "Odustani", forma za definiranje se zatvara.
 
 Sustav uspostavlja vezu s bazom podataka radi unosa informacija o autobusnoj stanici. Ako su unesene informacije ispravne, sustav ih sprema u bazu podataka, provjerava jesu li se podaci uspješno spremljeni te šalje povratnu poruku zaposleniku o uspješnosti spremanja.
 
+![Dijagram aktivnosti UC1](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/52f50db2-2a97-41cb-986b-daa97bf33b32)
+
+![Dijagram aktivnosti 1](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/4817feb3-44c6-41d9-b63d-8fa569eff3d5)
+
 #### 2.2.5. Dijagram klasa <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
 
 U ovom dijelu prikazan je dijagram klasa za slučaj korištenja Definiranje autobusnih stanica uz mogućnost ažuriranja. Na dijagramu je definirano pet klasa od kojih he jedna apstraktna. Apstraktna klasa InformacijeoStranici sadrži sve ono što općenito vrijedi za svaku autobusnu stanicu. Klasa RepozitorijStanica sadrži instancu klase Stanica te su povezane vezom kompozicije. Također, ova klasa je povezana vezom agregacije  s klasom PristupBaziPOdataka. Klasa ObrazacZaDefiniranjeStanice i klasa RepozitorijStanica povezane su vezom agregacije. Ova klasa je istom vezom povezana i sa klasom Stanicam jer međusobno potvrđuju spremljenost podataka u bazi podataka. Klasom apstrakcije povezane su klase koje samo dohvaćaju instance druge klase, dok su vezom kompozicije povezane klase koje nastaju unutar već stvorene klase (Stanica nastaje unutar RepozitorijStanica).
+
+![Dijagram klasa 1](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/b1a4aa56-cfdd-45b6-a3d4-678943db86c3)
 
 ### 2.3. Specifikacija slučaja korištenja <naziv UC2>
 
