@@ -36,6 +36,8 @@ Skice ekrana za slučaj korištenja Definiranje autobusnih stanica uz mogućnost
 
 #### 2.2.3. Dijagram slijeda <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
 
+
+
 #### 2.2.4. Dijagram aktivnosti <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
 
 #### 2.2.5. Dijagram klasa <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
