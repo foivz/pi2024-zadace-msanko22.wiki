@@ -111,17 +111,20 @@ U ovom dijelu prikazan je dijagram aktivnosti srednje razine detalja za slučaj 
 ![Dijagram aktivnosti 2](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/477fc81f-28bd-43f4-8f45-934d1b7639e6)
 
 ### 2.3.5. Dijagram klasa <i> Prikaz autobusnih linija i voznih redova </i>
+U ovom dijelu prikazan je dijagram klasa za slučaj korištenja <i> Prikaz autobusnih linija i voznih redova </i>. Iz prikazanog vidimo da se dijagram sastoji od 6 klasa i vezama među njima. Vezom agregacije povezane su klase PristupBaziPodataka, RepozitorijInformacija, KreatorIzvještaja i ObrazacZaGeneriranjeIzvještaja. A vezom kompozicije su povezane klase Informacije i RepozitorijInformacija, te također i klase KreatorIzvještaja sa klasom Izvještaj.
 
 ![Dijagram klasa 2](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/c7cef7c5-efbf-4677-ad2b-575db73cca60)
 
 
 ## 2.4. Kompletan dijagram klasa
+U ovom dijelu prikazan je kompletan dijagram klasa koji povezuje sve klase koje smo prethodno analizirali u slučaju korištenja <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i> i slučaju korištenja <i> Prikaz autobusnih linija i voznih redova </i>. <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i> i  <i> Prikaz autobusnih linija i voznih redova </i> preko klase PristupBaziPodataka međusobno su povezani vezom agregacije. Oba slučajeva korištenja koriste klasu PristupBaziPodataka kako bi ostvarili svoje funcionalnosti koje smo prethodno upoznali.
 
 ![Kompletan dijagram klasa](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/878c6687-d2b2-4f98-a637-5c233ade5959)
 
 
 ## 2.5. Kompletan model podataka (ERA dijagram)
-Prikazan je kompletan ERA model za slučajeve korištenja koji su bili detaljno analizirani. Općenito ERA model prikazuje entitete, njihove atribute i veze između entiteta. Sastoji se od 6 entiteta. A to su: (1) Baza Podataka <br> (2) Autobusne stanice <br> (3) Obrazac za definiranje autobusnih stanica <br> (4) Zaposlenik <br> (5) Obrazac za generiranje izvještaja <br> (6) Izvještaj  
+Prikazan je kompletan ERA model za slučajeve korištenja koji su bili detaljno analizirani. Općenito ERA model prikazuje entitete, njihove atribute i veze između entiteta. Sastoji se od 6 entiteta. A to su: <br> (1) Baza Podataka <br> (2) Autobusne stanice <br> (3) Obrazac za definiranje autobusnih stanica <br> (4) Zaposlenik <br> (5) Obrazac za generiranje izvještaja <br> (6) Izvještaj  
+Svaki entitet ima svoje atribute te veze prema ostalim entitetima. TO jasnije vidimo u prikazu ERA modela.
 
 
 ![ERA model1](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/ce73c645-8839-416b-8d9c-d535d5421160)
