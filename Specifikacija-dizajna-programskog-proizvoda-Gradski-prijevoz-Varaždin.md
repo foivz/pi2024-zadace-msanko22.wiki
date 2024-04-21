@@ -27,7 +27,7 @@ Stanje sustava nakon uspješnog izvršenja | U sustav je definirana nova autobus
 Iznimke | Autobusna stanica je već do prije unesena
 Stanje sustava nakon pojave iznimke | Nije definirana nova autobusna stanica
 Standardni proces |  (1) Zaposlenik pristupa obrascu za definiranje autobusnih stanica u sustav <br> (2) Sustav prikazuje obrazac za definiranje autobusnih stanica  <br> (3) Zaposlenik unosi informacije o autobusnoj stanici  <br> (4) Zaposlenik želi pohraniti informacije koje je unio za autobusnu stanicu.  <br> (5) Sustav provjerava ispravnost unesenih informacija  <br> (6) Sustav zabilježuje promjene i sprema podatke u svoju bazu podataka  <br> (7) Sustav šalje obavijest o uspješnom spremanju informacija  <br> (8) Zaposlenik zaprima obavijest  <br> (9) Sustav zatvara obrazac za definiranje autobusnih stanica
-Alternativni proces | (1) prvi <br> (2) drugi  <br> (3) treći
+Alternativni proces | 1. <br> (1-2) Kao i kod standardni proces prvi <br> (3) Zaposlenik mijenja informacije o autobusnoj stanici  <br> (4-9) Kao i kod standardnog procesa
 
 
 #### 2.2.2. Skice ekrana uključenih u <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
