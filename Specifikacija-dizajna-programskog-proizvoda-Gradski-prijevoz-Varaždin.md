@@ -91,6 +91,7 @@ Alternativni proces | (1) Izvještaj neće biti generiran
 
 
 #### 2.3.2. Skice ekrana uključenih u <i> Prikaz autobusnih linija i voznih redova </i>
+Skice ekrana za slučaj korištenja Prikaz autobusnih linija i voznih redova sastoji se od obrasca koja u sebi sadrži okvir za odabir autobusne linije i voznog reda za koje zaposlenik želi generirati izvještaj. Obrazac se sastoji od  gumba "Generiraj" koji služi za prikaz iformacija odabrane autobusne linije i voznog reda. Nakon generiranja sadržaja, gumb se mijenja u "Ispis" koji pruža mogućnost ispisa dobivenih informacija u papirnati oblik te nakon toga se izlazi iz obrasca
 
 ![Izvještaj1](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/f1eaa149-6680-4073-b762-ece6eea0b375)
 ![Izvještaj2](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/92c43043-55b4-4d50-aef0-06e6d13a0f21)
