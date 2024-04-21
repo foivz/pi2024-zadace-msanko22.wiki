@@ -14,31 +14,31 @@ U nastavku je prikazan dijagram slučajeva korištenja svih funkcionalnih zahtje
 
 ### 2.2. Specifikacija slučaja korištenja <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
 
-#### 2.2.1. Detaljna specifikacija Definiranje autobusnih stanica uz mogućnost ažuriranja
+#### 2.2.1. Detaljna specifikacija <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
 
 Naziv| Opis
 -- | --
-Naziv | Naziv zahtjeva
-Kratki opis | opis 1
-Sudionici | Tko sudjeluje
-Okidači | Koji je okidač
-Preduvjet | Preduvjet za ispunjenje
-Stanje sustava nakon uspješnog izvršenja | stanje 1
-Iznimke | iznimka 1
-Stanje sustava nakon pojave iznimke | iznimka 2
-Standardni proces |  (1) prvi <br> (2) drugi  <br> (3) treći
+Naziv | Definiranje autobusnih stanica uz mogućnost ažuriranja 
+Kratki opis | Zaposlenik unosi, briše ili mijenja stanice iz sustava
+Sudionici | Zaposlenik
+Okidači | Zaposlenik pristupa definiranju autobusnih stanica
+Preduvjet | Zaposlenik mora biti prijavljen u sustav
+Stanje sustava nakon uspješnog izvršenja | U sustav je definirana nova autobusna stanica
+Iznimke | Autobusna stanica je već do prije unesena
+Stanje sustava nakon pojave iznimke | Nije definirana nova autobusna stanica
+Standardni proces |  (1) Zaposlenik pristupa obrascu za definiranje autobusnih stanica u sustav <br> (2) Sustav prikazuje obrazac za definiranje autobusnih stanica  <br> (3) Zaposlenik unosi informacije o autobusnoj stanici  <br> (4) Zaposlenik želi pohraniti informacije koje je unio za autobusnu stanicu.  <br> (5) Sustav provjerava ispravnost unesenih informacija  <br> (6) Sustav zabilježuje promjene i sprema podatke u svoju bazu podataka  <br> (7) Sustav šalje obavijest o uspješnom spremanju informacija  <br> (8) Zaposlenik zaprima obavijest  <br> (9) Sustav zatvara obrazac za definiranje autobusnih stanica
 Alternativni proces | (1) prvi <br> (2) drugi  <br> (3) treći
 
 
-#### 2.2.2. Skice ekrana uključenih u Definiranje autobusnih stanica uz mogućnost ažuriranja
+#### 2.2.2. Skice ekrana uključenih u <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
 
 Skice ekrana za slučaj korištenja Definiranje autobusnih stanica uz mogućnost ažuriranja sastoje se od obrasca koji u sebi sadrži podatke o stanici (Broj stanice, Naziv/Adresa stanice, Dodatni opis, Br. perona na stanici, Linija, Kapacitet) te sadrži i gumbe za upis nove stanice  i gumba za odustajanje od radnje. Sustav tijekom unosa podataka provjerava njihovu točnost i postoji li navedena stanica u sustavu od ranije. Nakon završetka unosa, sustav prikazuje poruku o uspješnosti upisa stanice.
 
-#### 2.2.3. Dijagram slijeda UC1
+#### 2.2.3. Dijagram slijeda <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
 
-#### 2.2.4. Dijagram aktivnosti UC1
+#### 2.2.4. Dijagram aktivnosti <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
 
-#### 2.2.5. Dijagram klasa UC1
+#### 2.2.5. Dijagram klasa <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
 
 ### 2.3. Specifikacija slučaja korištenja <naziv UC2>
 
