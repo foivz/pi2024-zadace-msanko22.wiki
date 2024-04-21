@@ -30,7 +30,9 @@ Standardni proces |  (1) prvi <br> (2) drugi  <br> (3) treći
 Alternativni proces | (1) prvi <br> (2) drugi  <br> (3) treći
 
 
-#### 2.2.2. Skice ekrana uključenih u UC1
+#### 2.2.2. Skice ekrana uključenih u definiranje autobusnih stanica uz mogućnost ažuriranja
+
+Skice ekrana za slučaj korištenja Definiranje autobusnih stanica uz mogućnost ažuriranja sastoje se od obrasca koji u sebi sadrži podatke o stanici (Broj stanice, Naziv/Adresa stanice, Dodatni opis, Br. perona na stanici, Linija, Kapacitet) te sadrži i gumbe za upis nove stanice  i gumba za odustajanje od radnje. Sustav tijekom unosa podataka provjerava njihovu točnost i postoji li navedena stanica u sustavu od ranije. Nakon završetka unosa, sustav prikazuje poruku o uspješnosti upisa stanice.
 
 #### 2.2.3. Dijagram slijeda UC1
 
