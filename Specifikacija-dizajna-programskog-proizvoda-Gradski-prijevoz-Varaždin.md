@@ -19,7 +19,7 @@ U nastavku je prikazan dijagram slučajeva korištenja svih funkcionalnih zahtje
 ## 2.2. Specifikacija slučaja korištenja <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
 
 ### 2.2.1. Detaljna specifikacija <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
-U nastavku navedena je detaljna specifikacija za slučaj korištenja Definiranje autobusnih stanica uz mogućnost ažuriranja. Unutar tablice navedeni su naziv, kratak opis, sudionici, okidač, preduvjet, stanje sustava nakon izvršenja, iznimke, stanje sustava nakon pojave iznimke, standardni proces te alternativni proces.
+U nastavku navedena je detaljna specifikacija za slučaj korištenja <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>. Unutar tablice navedeni su naziv, kratak opis, sudionici, okidač, preduvjet, stanje sustava nakon izvršenja, iznimke, stanje sustava nakon pojave iznimke, standardni proces te alternativni proces.
 
 
 Naziv| Opis
@@ -38,7 +38,7 @@ Alternativni proces | 1. <br> (1-2) Kao i kod standardni proces prvi <br> (3) Za
 
 ### 2.2.2. Skice ekrana uključenih u <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
 
-Skice ekrana za slučaj korištenja Definiranje autobusnih stanica uz mogućnost ažuriranja sastoje se od obrasca koji u sebi sadrži podatke o stanici (Broj stanice, Naziv/Adresa stanice, Dodatni opis, Br. perona na stanici, Linija, Kapacitet) te sadrži i gumbe za upis nove stanice  i gumba za odustajanje od radnje. Sustav tijekom unosa podataka provjerava njihovu točnost i postoji li navedena stanica u sustavu od ranije. Nakon završetka unosa, sustav prikazuje poruku o uspješnosti upisa stanice.
+Skice ekrana za slučaj korištenja <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i> sastoje se od obrasca koji u sebi sadrži podatke o stanici (Broj stanice, Naziv/Adresa stanice, Dodatni opis, Br. perona na stanici, Linija, Kapacitet) te sadrži i gumbe za upis nove stanice  i gumba za odustajanje od radnje. Sustav tijekom unosa podataka provjerava njihovu točnost i postoji li navedena stanica u sustavu od ranije. Nakon završetka unosa, sustav prikazuje poruku o uspješnosti upisa stanice.
 
 
 ![Skica definiranja autobusnih stanica](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/ab776c4e-a20a-471a-8788-23ad9426d5dd)
@@ -58,7 +58,7 @@ Zaposlenik koristi obrazac za unos informacija o autobusnoj stanici. Ostale radn
 
 ### 2.2.4. Dijagram aktivnosti <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
 
-Dijagram srednje razine detalja aktivnosti za slučaj korištenja Definiranje autobusnih stanica uz mogućnost ažuriranja prikazuje interakciju između zaposlenika i sustava "gradski prijevoz Varaždin". Proces počinje kada zaposlenik pristupa obrascu za definiranje autobusnih stanica. Nakon toga, zaposlenik unosi informacije o autobusnoj stanici i traži njihovo spremanje pritiskom na gumb "Upiši". Ako zaposlenik pritisne gumb "Odustani", forma za definiranje se zatvara.
+Dijagram srednje razine detalja aktivnosti za slučaj korištenja <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i> prikazuje interakciju između zaposlenika i sustava "gradski prijevoz Varaždin". Proces počinje kada zaposlenik pristupa obrascu za definiranje autobusnih stanica. Nakon toga, zaposlenik unosi informacije o autobusnoj stanici i traži njihovo spremanje pritiskom na gumb "Upiši". Ako zaposlenik pritisne gumb "Odustani", forma za definiranje se zatvara.
 
 Sustav uspostavlja vezu s bazom podataka radi unosa informacija o autobusnoj stanici. Ako su unesene informacije ispravne, sustav ih sprema u bazu podataka, provjerava jesu li se podaci uspješno spremljeni te šalje povratnu poruku zaposleniku o uspješnosti spremanja.
 
@@ -66,14 +66,14 @@ Sustav uspostavlja vezu s bazom podataka radi unosa informacija o autobusnoj sta
 
 ### 2.2.5. Dijagram klasa <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
 
-U ovom dijelu prikazan je dijagram klasa za slučaj korištenja Definiranje autobusnih stanica uz mogućnost ažuriranja. Na dijagramu je definirano pet klasa od kojih he jedna apstraktna. Apstraktna klasa InformacijeoStranici sadrži sve ono što općenito vrijedi za svaku autobusnu stanicu. Klasa RepozitorijStanica sadrži instancu klase Stanica te su povezane vezom kompozicije. Također, ova klasa je povezana vezom agregacije  s klasom PristupBaziPOdataka. Klasa ObrazacZaDefiniranjeStanice i klasa RepozitorijStanica povezane su vezom agregacije. Ova klasa je istom vezom povezana i sa klasom Stanicam jer međusobno potvrđuju spremljenost podataka u bazi podataka. Klasom apstrakcije povezane su klase koje samo dohvaćaju instance druge klase, dok su vezom kompozicije povezane klase koje nastaju unutar već stvorene klase (Stanica nastaje unutar RepozitorijStanica).
+U ovom dijelu prikazan je dijagram klasa za slučaj korištenja <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>. Na dijagramu je definirano pet klasa od kojih he jedna apstraktna. Apstraktna klasa InformacijeoStranici sadrži sve ono što općenito vrijedi za svaku autobusnu stanicu. Klasa RepozitorijStanica sadrži instancu klase Stanica te su povezane vezom kompozicije. Također, ova klasa je povezana vezom agregacije  s klasom PristupBaziPOdataka. Klasa ObrazacZaDefiniranjeStanice i klasa RepozitorijStanica povezane su vezom agregacije. Ova klasa je istom vezom povezana i sa klasom Stanicam jer međusobno potvrđuju spremljenost podataka u bazi podataka. Klasom apstrakcije povezane su klase koje samo dohvaćaju instance druge klase, dok su vezom kompozicije povezane klase koje nastaju unutar već stvorene klase (Stanica nastaje unutar RepozitorijStanica).
 
 ![Dijagram klasa 1](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/b1a4aa56-cfdd-45b6-a3d4-678943db86c3)
 
 ## 2.3. Specifikacija slučaja korištenja <i> Prikaz autobusnih linija i voznih redova </i>
 
 ### 2.3.1. Detaljna specifikacija <i> Prikaz autobusnih linija i voznih redova </i>
-U nastavku navedena je detaljna specifikacija za slučaj korištenja Prikaz autobusnih linija i voznih redova. Unutar tablice navedeni su naziv, kratak opis, sudionici, okidač, preduvjet, stanje sustava nakon izvršenja, iznimke, stanje sustava nakon pojave iznimke, standardni proces te alternativni proces.
+U nastavku navedena je detaljna specifikacija za slučaj korištenja <i> Prikaz autobusnih linija i voznih redova </i>. Unutar tablice navedeni su naziv, kratak opis, sudionici, okidač, preduvjet, stanje sustava nakon izvršenja, iznimke, stanje sustava nakon pojave iznimke, standardni proces te alternativni proces.
 
 Naziv| Opis
 -- | --
@@ -91,7 +91,7 @@ Alternativni proces | (1) Izvještaj neće biti generiran
 
 
 ### 2.3.2. Skice ekrana uključenih u <i> Prikaz autobusnih linija i voznih redova </i>
-Skice ekrana za slučaj korištenja Prikaz autobusnih linija i voznih redova sastoji se od obrasca koja u sebi sadrži okvir za odabir autobusne linije i voznog reda za koje zaposlenik želi generirati izvještaj. Obrazac se sastoji od  gumba "Generiraj" koji služi za prikaz iformacija odabrane autobusne linije i voznog reda. Nakon generiranja sadržaja, gumb se mijenja u "Ispis" koji pruža mogućnost ispisa dobivenih informacija u papirnati oblik te nakon toga se izlazi iz obrasca
+Skice ekrana za slučaj korištenja <i> Prikaz autobusnih linija i voznih redova </i> sastoji se od obrasca koja u sebi sadrži okvir za odabir autobusne linije i voznog reda za koje zaposlenik želi generirati izvještaj. Obrazac se sastoji od  gumba "Generiraj" koji služi za prikaz iformacija odabrane autobusne linije i voznog reda. Nakon generiranja sadržaja, gumb se mijenja u "Ispis" koji pruža mogućnost ispisa dobivenih informacija u papirnati oblik te nakon toga se izlazi iz obrasca
 
 ![Izvještaj1](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/f1eaa149-6680-4073-b762-ece6eea0b375)
 ![Izvještaj2](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/92c43043-55b4-4d50-aef0-06e6d13a0f21)
@@ -100,7 +100,7 @@ Skice ekrana za slučaj korištenja Prikaz autobusnih linija i voznih redova sas
 ![Izvještaj3](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/c2c9af1a-983f-4e7a-9fde-91e54896b5f6)
 
 ### 2.3.3. Dijagram slijeda <i> Prikaz autobusnih linija i voznih redova </i>
-U ovom dijelu prikazan je dijagram slijeda razine dizajna za slučaj korištenja Prikaz autobusnih linija i voznih redova. Dijagram prikazuje interakciju zaposlenika i sustava uz prikaz interne komunikacije između objekata sustava. Dijagram se sastoji instanci Zaposlenik(uloga) , ObrazacZaGeneriranjeIzvještaja(stereotip sustava), KreatorIzvještaja(stereotip sustava), RepozitorijInformacija(stereotip kontrole), Izvještaj(stereotip entiteta) i PristupBaziPodataka (stereotip granice) te poruka i odgovora između instanci. Zaposlenik komunicira sa sustavom preko obrasca za generiranje izvještaja. Nakon odabira autobusne linije i voznog reda, unutar sustava se kreira izvještaj informacija za odabrane informacije. RepozitorijInformacija čita informacije iz baze podataka o odabranoj autobusnoj liniji i voznom redu i pomoću tih informacija se stvara objekt s tim informacijama. Izvještaj se na kraju prikazuje zaposleniku koji može dobiveni izvještaj ispisati. Na samom kraju se zatvara obrazac.
+U ovom dijelu prikazan je dijagram slijeda razine dizajna za slučaj korištenja <i> Prikaz autobusnih linija i voznih redova </i>. Dijagram prikazuje interakciju zaposlenika i sustava uz prikaz interne komunikacije između objekata sustava. Dijagram se sastoji instanci Zaposlenik(uloga) , ObrazacZaGeneriranjeIzvještaja(stereotip sustava), KreatorIzvještaja(stereotip sustava), RepozitorijInformacija(stereotip kontrole), Izvještaj(stereotip entiteta) i PristupBaziPodataka (stereotip granice) te poruka i odgovora između instanci. Zaposlenik komunicira sa sustavom preko obrasca za generiranje izvještaja. Nakon odabira autobusne linije i voznog reda, unutar sustava se kreira izvještaj informacija za odabrane informacije. RepozitorijInformacija čita informacije iz baze podataka o odabranoj autobusnoj liniji i voznom redu i pomoću tih informacija se stvara objekt s tim informacijama. Izvještaj se na kraju prikazuje zaposleniku koji može dobiveni izvještaj ispisati. Na samom kraju se zatvara obrazac.
 
 ![Dijagram slijeda UC2](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/e9786b6c-23eb-40f4-a142-ba5a2fc55d17)
 
