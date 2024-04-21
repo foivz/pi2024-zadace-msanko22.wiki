@@ -14,7 +14,7 @@ U nastavku je prikazan dijagram slučajeva korištenja svih funkcionalnih zahtje
 
 #### 2.1.1. Dijagram slučajeva korištenja
 
-![Glavni Use case](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/ba258776-bc5e-4c5b-8eae-ab16893fe07b)
+![Use Case glavni](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/2c206adb-e42b-4f4d-9a13-fd1ab73ddcd7)
 
 ### 2.2. Specifikacija slučaja korištenja <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
 
@@ -37,6 +37,13 @@ Alternativni proces | 1. <br> (1-2) Kao i kod standardni proces prvi <br> (3) Za
 #### 2.2.2. Skice ekrana uključenih u <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
 
 Skice ekrana za slučaj korištenja Definiranje autobusnih stanica uz mogućnost ažuriranja sastoje se od obrasca koji u sebi sadrži podatke o stanici (Broj stanice, Naziv/Adresa stanice, Dodatni opis, Br. perona na stanici, Linija, Kapacitet) te sadrži i gumbe za upis nove stanice  i gumba za odustajanje od radnje. Sustav tijekom unosa podataka provjerava njihovu točnost i postoji li navedena stanica u sustavu od ranije. Nakon završetka unosa, sustav prikazuje poruku o uspješnosti upisa stanice.
+
+
+![Skica definiranja autobusnih stanica](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/ab776c4e-a20a-471a-8788-23ad9426d5dd)
+![Slika obrazac za novo vozilo1](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/887eea1f-7ead-4a8f-9289-44557e679d65)
+![Slika obrazac za novo vozilo2](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/4e382cf4-fb0d-4243-bb83-5935fee0f5ea)
+![Slika obrazac za novo vozilo3](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/16411e2e-dbd3-4d2b-9a6b-427cdb869b5c)
+
 
 #### 2.2.3. Dijagram slijeda <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
 
