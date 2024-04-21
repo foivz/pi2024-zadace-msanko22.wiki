@@ -85,8 +85,7 @@ Preduvjet | (1) Zaposlenik je prijavljen u sustav. <br> (2) Autobusne stanice su
 Stanje sustava nakon uspješnog izvršenja | Generiran je izvještaj koji se može postaviti na autobusnu stanicu.
 Iznimke | Zaposlenik ne želi generirati izvještaj
 Stanje sustava nakon pojave iznimke | Izvještaj nije kreiran
-Standardni proces |  (1) Zaposlenik zahtjeva generiranje izvještaja za određenu autobusnu stanicu, liniju i vozni red. <br> (2) Sustav započinje generiranje izvještaja  <br> (3) Sustav dohvaća informacije za odabrane kriterije. <br> (4) Sustav prikazuje informacije <br> (5) Zaposlenik traži ispis izvještaja <br> (3) Sustav ispisuje izvještaj <br> (6) Zaposlenik traži zatvaranje statističkog izvještaja. <br>(6) Sustav zatvara 
- izvještaj.
+Standardni proces |  (1) Zaposlenik zahtjeva generiranje izvještaja za određenu autobusnu stanicu, liniju i vozni red. <br> (2) Sustav započinje generiranje izvještaja  <br> (3) Sustav dohvaća informacije za odabrane kriterije. <br> (4) Sustav prikazuje informacije <br> (5) Zaposlenik traži ispis izvještaja <br> (3) Sustav ispisuje izvještaj <br> (6) Zaposlenik traži zatvaranje statističkog izvještaja. <br>(6) Sustav zatvara izvještaj.
 Alternativni proces | (1) Izvještaj neće biti generiran
 
 
