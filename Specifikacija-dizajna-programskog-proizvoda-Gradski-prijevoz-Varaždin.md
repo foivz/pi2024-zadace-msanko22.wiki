@@ -100,11 +100,24 @@ Skice ekrana za slučaj korištenja Prikaz autobusnih linija i voznih redova sas
 ![Izvještaj3](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/c2c9af1a-983f-4e7a-9fde-91e54896b5f6)
 
 ### 2.3.3. Dijagram slijeda <i> Prikaz autobusnih linija i voznih redova </i>
+U ovom dijelu prikazan je dijagram slijeda razine dizajna za slučaj korištenja Prikaz autobusnih linija i voznih redova. Dijagram prikazuje interakciju zaposlenika i sustava uz prikaz interne komunikacije između objekata sustava. Dijagram se sastoji instanci Zaposlenik(uloga) , ObrazacZaGeneriranjeIzvještaja(stereotip sustava), KreatorIzvještaja(stereotip sustava), RepozitorijInformacija(stereotip kontrole), Izvještaj(stereotip entiteta) i PristupBaziPodataka (stereotip granice) te poruka i odgovora između instanci. Zaposlenik komunicira sa sustavom preko obrasca za generiranje izvještaja. Nakon odabira autobusne linije i voznog reda, unutar sustava se kreira izvještaj informacija za odabrane informacije. RepozitorijInformacija čita informacije iz baze podataka o odabranoj autobusnoj liniji i voznom redu i pomoću tih informacija se stvara objekt s tim informacijama. Izvještaj se na kraju prikazuje zaposleniku koji može dobiveni izvještaj ispisati. Na samom kraju se zatvara obrazac.
+
+![Dijagram slijeda UC2](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/e9786b6c-23eb-40f4-a142-ba5a2fc55d17)
 
 ### 2.3.4. Dijagram aktivnosti <i> Prikaz autobusnih linija i voznih redova </i>
 
+U ovom dijelu prikazan je dijagram aktivnosti srednje razine detalja za slučaj korištenja <i> Prikaz autobusnih linija i voznih redova </i>. U dijagram aktivnosti uključeni su zaposlenik i sustav "gradski prijevoz Varaždin". Slučaj započinje aktivnosti zaposlenika koji pristupa obrascu za generiranje izvještaja. Nakon toga, zaposlenik unosi potrebne informacije (autobusnu liniju i vozni red), uz pomoć gumba "Generiraj". Ukoliko je gumb pritisnut, uspostavlja se veza sa sustavom. Sustav stupa u kontakt s bazom podataka te se vrši dohvaćanje podataka o odabranoj autobusnoj stanici. Nakon dohvata podataka, KreatorIzvještaja kreira izvještaj i šalje ga formi za generiranje izvještaja koja ga prikazuje zaposleniku. Zaposlenik ima opciju odabrati gumb "Ispiši" kojim pokreće akciju ispisa izvještaja u papirnati oblik. Nakon završenog ispisa, sustav šalje poruku o uspješnom ispisu zaposleniku koji ju zaprima.
+
+![Dijagram aktivnosti 2](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/477fc81f-28bd-43f4-8f45-934d1b7639e6)
+
 ### 2.3.5. Dijagram klasa <i> Prikaz autobusnih linija i voznih redova </i>
 
+![Dijagram klasa 2](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/c7cef7c5-efbf-4677-ad2b-575db73cca60)
+
+
 ## 2.4. Kompletan dijagram klasa
+
+![Kompletan dijagram klasa](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/878c6687-d2b2-4f98-a637-5c233ade5959)
+
 
 ## 2.5. Kompletan model podataka (ERA dijagram)
