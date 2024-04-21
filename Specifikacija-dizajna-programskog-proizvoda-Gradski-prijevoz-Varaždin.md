@@ -60,8 +60,6 @@ Dijagram srednje razine detalja aktivnosti za slučaj korištenja Definiranje au
 
 Sustav uspostavlja vezu s bazom podataka radi unosa informacija o autobusnoj stanici. Ako su unesene informacije ispravne, sustav ih sprema u bazu podataka, provjerava jesu li se podaci uspješno spremljeni te šalje povratnu poruku zaposleniku o uspješnosti spremanja.
 
-![Dijagram aktivnosti UC1](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/52f50db2-2a97-41cb-986b-daa97bf33b32)
-
 ![Dijagram aktivnosti 1](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/4817feb3-44c6-41d9-b63d-8fa569eff3d5)
 
 #### 2.2.5. Dijagram klasa <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
@@ -73,6 +71,7 @@ U ovom dijelu prikazan je dijagram klasa za slučaj korištenja Definiranje auto
 ### 2.3. Specifikacija slučaja korištenja <naziv UC2>
 
 #### 2.3.1. Detaljna specifikacija UC2
+U ovom dijelu navedena je detaljna specifikacija za slučaj korištenja Prikaz autobusnih linija i voznih redova. Unutar tablice opisa na
 
 Naziv| Opis
 -- | --
