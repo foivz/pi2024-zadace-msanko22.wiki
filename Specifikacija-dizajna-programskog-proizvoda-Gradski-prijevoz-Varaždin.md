@@ -14,7 +14,7 @@ U nastavku je prikazan dijagram slučajeva korištenja svih funkcionalnih zahtje
 
 ### 2.1.1. Dijagram slučajeva korištenja
 
-![Use Case glavni](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/2c206adb-e42b-4f4d-9a13-fd1ab73ddcd7)
+![Use case](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/df2b7dab-4dfb-4000-90e7-a3efb2a6718f)
 
 ## 2.2. Specifikacija slučaja korištenja <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
 
@@ -66,9 +66,10 @@ Sustav uspostavlja vezu s bazom podataka radi unosa informacija o autobusnoj sta
 
 ### 2.2.5. Dijagram klasa <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>
 
-U ovom dijelu prikazan je dijagram klasa za slučaj korištenja <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>. Na dijagramu je definirano pet klasa od kojih he jedna apstraktna. Apstraktna klasa InformacijeoStranici sadrži sve ono što općenito vrijedi za svaku autobusnu stanicu. Klasa RepozitorijStanica sadrži instancu klase Stanica te su povezane vezom kompozicije. Također, ova klasa je povezana vezom agregacije  s klasom PristupBaziPOdataka. Klasa ObrazacZaDefiniranjeStanice i klasa RepozitorijStanica povezane su vezom agregacije. Ova klasa je istom vezom povezana i sa klasom Stanicam jer međusobno potvrđuju spremljenost podataka u bazi podataka. Klasom apstrakcije povezane su klase koje samo dohvaćaju instance druge klase, dok su vezom kompozicije povezane klase koje nastaju unutar već stvorene klase (Stanica nastaje unutar RepozitorijStanica).
+U ovom dijelu prikazan je dijagram klasa za slučaj korištenja <i> Definiranje autobusnih stanica uz mogućnost ažuriranja </i>. Na dijagramu je definirano četiri klasa. Klasa Stanica sadrži sve ono što općenito vrijedi za svaku autobusnu stanicu. Klasa RepozitorijStanica sadrži instancu klase Stanica te su povezane vezom kompozicije. Također, ova klasa je povezana vezom agregacije  s klasom PristupBaziPOdataka. Klasa ObrazacZaDefiniranjeStanice i klasa RepozitorijStanica povezane su vezom agregacije. Ova klasa je istom vezom povezana i sa klasom Stanicam jer međusobno potvrđuju spremljenost podataka u bazi podataka. Klasom apstrakcije povezane su klase koje samo dohvaćaju instance druge klase, dok su vezom kompozicije povezane klase koje nastaju unutar već stvorene klase (Stanica nastaje unutar RepozitorijStanica).
 
-![Dijagram klasa 1](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/b1a4aa56-cfdd-45b6-a3d4-678943db86c3)
+![Dijagram klasa](https://github.com/foivz/pi2024-zadace-msanko22/assets/162149594/07b16fff-d6a9-4b64-8175-5f5bc0f63653)
+
 
 ## 2.3. Specifikacija slučaja korištenja <i> Prikaz autobusnih linija i voznih redova </i>
 
